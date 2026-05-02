@@ -1,0 +1,23 @@
+{
+  "total_score": 78.5,
+  "dimensions": {
+    "functional": {
+      "score": 91.1,
+      "weight": 0.55
+    },
+    "api": {
+      "score": 93.3,
+      "weight": 0.25
+    },
+    "performance": {
+      "score": 75.0,
+      "weight": 0.1
+    },
+    "security": {
+      "score": 45.0,
+      "weight": 0.1
+    }
+  },
+  "grade": "B+",
+  "trend": "stable"
+}

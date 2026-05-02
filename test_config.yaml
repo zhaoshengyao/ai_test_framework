@@ -1,0 +1,58 @@
+# AI 全链路软件测试自动化系统 - 联调配置
+# ================================================
+# 用于 driver_bridge.py 联调测试
+
+# 项目基本信息
+project_name: "联调测试项目"
+project_type: "internal"
+version: "1.0.0"
+
+# 目标系统（mock 模式下不会真实访问）
+target:
+  base_url: "http://localhost:8080"              # 后端地址（S4连通/S6接口/S7压测/S8安全）
+  frontend_url: "http://localhost:3000"           # 前端地址（S5 UI自动化，没有可留空）
+  api_doc_url: "http://localhost:8080/v3/api-docs" # API文档地址（S1需求/S3用例生成）
+  api_doc_type: "openapi"                         # openapi 或 swagger
+
+# 技术栈
+tech_stack:
+  frontend: "vue3"
+  backend: "springboot"
+  database: "mysql"
+  api_style: "rest"
+
+# 测试工具
+tools:
+  ui_tool: "playwright"
+  api_tool: "httpx"
+  perf_tool: "jmeter"
+  security_tool: "zap"
+  jmeter_path: "D:\\jmeter\\jmeter\\bin"
+  # zap_path: "C:\\Program Files\\ZAP\\Zed Attack Proxy"
+
+# 认证配置（mock 模式下不会真实登录）
+auth:
+  method: "token"
+  login_url: "/api/auth/login"
+  username: "admin"
+  password: "admin123"
+  token_path: "$.data.token"
+  roles:
+    - role: "admin"
+      username: "admin"
+      password: "admin123"
+
+# v2.0 Agent 配置
+agent:
+  llm:
+    provider: "deepseek"
+    model: "deepseek-chat"
+    api_key: ""
+  max_steps: 40
+  max_tokens_budget: 200000
+  retry_on_error: 2
+  enable_planner: true
+  enable_memory: true
+  plan_first: true
+  verbose: true
+  output_dir: "./output"

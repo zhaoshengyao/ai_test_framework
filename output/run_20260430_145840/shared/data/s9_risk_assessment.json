@@ -1,0 +1,24 @@
+{
+  "risk_level": "medium",
+  "risk_score": 4.5,
+  "risk_matrix": {
+    "high_probability_high_impact": 2,
+    "high_probability_low_impact": 1,
+    "low_probability_high_impact": 3,
+    "low_probability_low_impact": 5
+  },
+  "top_risks": [
+    {
+      "risk": "安全漏洞未修复",
+      "probability": 0.7,
+      "impact": 4,
+      "mitigation": "修复高危漏洞后重新测试"
+    },
+    {
+      "risk": "性能峰值不达标",
+      "probability": 0.5,
+      "impact": 3,
+      "mitigation": "优化关键路径或调整SLA"
+    }
+  ]
+}

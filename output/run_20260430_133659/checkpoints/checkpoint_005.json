@@ -1,0 +1,467 @@
+{
+  "meta": {
+    "checkpoint_id": "checkpoint_005",
+    "task": "Full-chain automated testing, config: projects\\stablewatch_config.yaml, project type: internal",
+    "completed_stages": [
+      "S1",
+      "S10",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S9"
+    ],
+    "current_stage": "S10",
+    "step_count": 22,
+    "total_tokens": 143929,
+    "timestamp": "2026-04-30T13:43:28.635156",
+    "duration_seconds": 388.7,
+    "mock_mode": false,
+    "config_path": "projects\\stablewatch_config.yaml"
+  },
+  "working_data": {
+    "project_config": {
+      "project_name": "物联监测系统",
+      "base_url": "http://192.168.2.159:8000",
+      "project_type": "internal"
+    },
+    "requirements": [],
+    "strategy": {
+      "project_type": "internal",
+      "risk_level": "medium",
+      "domains": "all_enabled"
+    },
+    "api_cases": [
+      {
+        "total_cases": 42,
+        "crud_chain_cases": 0
+      }
+    ],
+    "ui_cases": [
+      {
+        "total_ui_cases": 1180
+      }
+    ],
+    "perf_scenarios": [],
+    "security_checks": [],
+    "openapi_result": {
+      "endpoint_count": 41,
+      "endpoints": [
+        "/api/auth/login/",
+        "/api/auth/logout/",
+        "/api/dashboard/overview/",
+        "/api/dashboard/trend/",
+        "/api/devices/",
+        "/api/devices/export/",
+        "/api/devices/{id}/",
+        "/api/devices/{id}/assign-product/",
+        "/api/devices/{id}/report-records/",
+        "/api/devices/{id}/report-records/export/",
+        "/api/devices/{id}/alert-records/",
+        "/api/devices/{id}/alert-records/export/",
+        "/api/devices/{id}/history/",
+        "/api/devices/{id}/history/export/",
+        "/api/products/",
+        "/api/products/{id}/",
+        "/api/products/{id}/sync-rule/",
+        "/api/products/{id}/sync-rule/parse-preview/",
+        "/api/products/{id}/monitor-rule/",
+        "/api/products/{id}/rule-set/",
+        "/api/products/manual-sync/",
+        "/api/users/",
+        "/api/users/{id}/",
+        "/api/users/{id}/reset-password/",
+        "/api/users/{id}/toggle-status/",
+        "/api/alerts/",
+        "/api/alerts/{id}/logs/",
+        "/api/alerts/handle/",
+        "/api/alerts/export/",
+        "/api/alerts/notification-config/",
+        "/api/alerts/notification-config/test/",
+        "/api/abnormal-devices/",
+        "/api/abnormal-devices/export/",
+        "/api/sync-jobs/",
+        "/api/sync-jobs/{id}/",
+        "/api/sync-jobs/status/",
+        "/api/sync-jobs/run-now/",
+        "/api/configs/",
+        "/api/configs/{id}/",
+        "/api/audit-logs/",
+        "/api/sync-ingest/push/"
+      ]
+    },
+    "connectivity": {
+      "base_url": "http://192.168.2.159:8000",
+      "target_reachable": true,
+      "api_doc_reachable": true
+    },
+    "ui_results": {
+      "total": 55,
+      "passed": 0,
+      "failed": 55,
+      "healed": 0
+    },
+    "api_results": {
+      "total": 10,
+      "passed": 1,
+      "failed": 0
+    },
+    "perf_results": {
+      "exit_code": 0,
+      "total_samples": 1011,
+      "error_rate": 0.2463,
+      "error_message": "",
+      "jtl_path": "C:\\Users\\Yoga X1\\WorkBuddy\\20260325134215\\ai_test_framework\\performance_results\\result_1777527568.jtl",
+      "total_duration_sec": 58.8
+    },
+    "stability_results": {
+      "is_stable": "True",
+      "cv_value": 0.0171,
+      "confidence": 0.8631
+    },
+    "business_vulns": [
+      {
+        "total_vulns": 0,
+        "high_severity": 0
+      }
+    ],
+    "filtered_alerts": [
+      {
+        "original_count": 0,
+        "filtered_count": 0,
+        "removed_false_positives": 0
+      }
+    ],
+    "attack_chains": [],
+    "aggregated_result": {
+      "total_cases": 0,
+      "total_defects": 0
+    },
+    "quality_score": {
+      "overall_score": 22.0,
+      "grade": "F",
+      "dimensions": {
+        "functional": 0.0,
+        "api": 88.0,
+        "performance": 0.0,
+        "security": 0.0
+      }
+    },
+    "risk_assessment": {
+      "risk_level": "critical",
+      "residual_risk": 14.8,
+      "risk_item_count": 3
+    },
+    "release_decision": {
+      "decision": "ReleaseDecision.NO_GO",
+      "decision_label": "ReleaseDecision.NO_GO",
+      "confidence": 0.4333,
+      "conditions_count": 0
+    },
+    "report_data": {
+      "chapter_count": 12,
+      "chapter_titles": [
+        "项目概览",
+        "测试策略",
+        "需求覆盖分析",
+        "功能测试结果",
+        "接口测试结果",
+        "性能测试结果",
+        "安全测试结果",
+        "风险评估",
+        "质量评估",
+        "发布决策",
+        "改进建议",
+        "附录"
+      ],
+      "chapters": [
+        {
+          "chapter_id": 1,
+          "title": "项目概览",
+          "content": {
+            "项目名称": "未指定",
+            "版本号": "未指定",
+            "项目类型": "内部项目",
+            "目标地址": "未指定",
+            "项目描述": "无"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 2,
+          "title": "测试策略",
+          "content": {
+            "测试方法": "自动化测试",
+            "项目类型": "内部项目",
+            "测试类型": [
+              "功能",
+              "接口",
+              "性能",
+              "安全"
+            ],
+            "预估耗时": "未估算"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 3,
+          "title": "需求覆盖分析",
+          "content": {
+            "需求总数": 0,
+            "已覆盖需求": 0,
+            "覆盖率": "未统计"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 4,
+          "title": "功能测试结果",
+          "content": {
+            "状态": "无功能测试数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 5,
+          "title": "接口测试结果",
+          "content": {
+            "状态": "无接口测试数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 6,
+          "title": "性能测试结果",
+          "content": {
+            "状态": "无性能测试数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 7,
+          "title": "安全测试结果",
+          "content": {
+            "状态": "无安全测试数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 8,
+          "title": "风险评估",
+          "content": {
+            "状态": "无风险评估数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 9,
+          "title": "质量评估",
+          "content": {
+            "状态": "无质量评估数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 10,
+          "title": "发布决策",
+          "content": {
+            "状态": "无发布决策数据"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 11,
+          "title": "改进建议",
+          "content": {
+            "状态": "无改进建议"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        },
+        {
+          "chapter_id": 12,
+          "title": "附录",
+          "content": {
+            "环境信息": "无",
+            "项目类型": "内部项目"
+          },
+          "charts": [],
+          "tables": [],
+          "sub_sections": []
+        }
+      ]
+    },
+    "report_files": {
+      "docx": {
+        "docx_path": "reports/StableWatch_测试报告.docx"
+      },
+      "html": {
+        "html_path": "reports/StableWatch_测试报告.html"
+      }
+    },
+    "config_path": "projects\\stablewatch_config.yaml",
+    "mock_mode": false,
+    "run_dir": "C:\\Users\\Yoga X1\\WorkBuddy\\20260325134215\\ai_test_framework\\output\\run_20260430_133659"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "thought": "\n根据当前状态分析，我需要开始执行 S1 阶段的需求分析。从任务信息可以看到，这是首次执行，需要先解析项目配置文件获取基本信息。\n\n当前进度显示待完成步骤包括解析项目配置，而 S1 阶段提示明确指出首先需要调用 `s1_parse_config` 解析配置文件。\n\n让我开始执行第一步：\n",
+      "action": "s1_parse_config",
+      "observation": "[OK] 成功解析配置文件: projects\\stablewatch_config.yaml\n{\n  \"project_name\": \"物联监测系统\",\n  \"base_url\": \"http://192.168.2.159:8000\",\n  \"project_type\": \"internal\"\n}\n产出文件: {\"config_path\": \"projects\\\\stablewatch_config.yaml\"}"
+    },
+    {
+      "step": 2,
+      "thought": "\n根据当前状态，我已经完成了S1阶段的配置解析，现在进入S2阶段的测试规划。根据项目信息，这是一个internal类型的物联监测系统项目。\n\n首先，我需要根据项目类型生成测试策略：\n",
+      "action": "s2_generate_strategy",
+      "observation": "[OK] 测试策略生成完成: internal/medium\n{\n  \"project_type\": \"internal\",\n  \"risk_level\": \"medium\",\n  \"domains\": \"all_enabled\"\n}"
+    },
+    {
+      "step": 3,
+      "thought": "\n根据当前状态分析，我已经完成了S1和S2阶段，现在进入S3用例生成阶段。根据项目配置和测试策略，我需要生成各类测试用例。\n\n从项目信息看：\n- 项目类型：internal（内部系统）\n- 有Web界面（前端地址：http://192.168.2.159:5173）\n- 测试策略已生成，domains为\"all_enabled\"（全面覆盖）\n\n按照S3阶段的优先级，首先需要生成接口测试用例。我将先",
+      "action": "s3_parse_openapi",
+      "observation": "[OK] Markdown 文档解析完成: 41 个端点（OpenAPI 格式不可用，已直接提取端点）\n{\n  \"endpoint_count\": 41,\n  \"endpoints\": [\n    \"/api/auth/login/\",\n    \"/api/auth/logout/\",\n    \"/api/dashboard/overview/\",\n    \"/api/dashboard/trend/\",\n    \"/api/devices/\",\n    \"/api/devices/export/\",\n    \"/api/devices/{id}/\",\n    \"/api/devices/{i"
+    },
+    {
+      "step": 4,
+      "thought": "\n根据当前状态分析，我已经完成了S1（配置解析）、S2（策略生成）和S3（OpenAPI解析）阶段。现在需要继续执行S3阶段的用例生成工作。\n\n从OpenAPI解析结果可以看到，系统已经识别了41个端点。现在我需要生成各类测试用例。让我按照顺序开始：\n\n1. 首先生成API测试用例\n",
+      "action": "s3_generate_api_cases",
+      "observation": "[OK] API 用例生成完成: 42 条（含 0 条 CRUD 链路用例）\n{\n  \"total_cases\": 42,\n  \"crud_chain_cases\": 0\n}"
+    },
+    {
+      "step": 5,
+      "thought": "\n根据当前状态分析，我已经完成了S1-S3阶段的工作，现在进入S4环境准备阶段。根据提示，连通性检测是执行前提，必须通过才能继续后续测试。让我先执行连通性检测。\n",
+      "action": "s4_check_connectivity",
+      "observation": "[OK] 连通性检测完成: 目标系统 ✅, API文档 ✅\n{\n  \"base_url\": \"http://192.168.2.159:8000\",\n  \"target_reachable\": true,\n  \"api_doc_reachable\": true\n}"
+    },
+    {
+      "step": 6,
+      "thought": "\n根据当前状态分析，我需要先完成S3阶段的剩余工作，然后才能进入S5 UI自动化测试阶段。\n\n**当前状态分析**:\n- S1: ✅ 配置解析完成\n- S2: ✅ 策略生成中  \n- S3: 🔄 部分完成（已生成API用例，但UI/性能/安全用例未生成）\n- S4: ✅ 连通性检测完成\n- S5: ⏳ 待执行（需要先完成S3剩余工作）\n\n**下一步行动**: 继续完成S3阶段的UI测试用例生成\n",
+      "action": "s3_generate_ui_cases",
+      "observation": "[FAIL] 执行失败: 必须提供 requirements 或 page_specs"
+    },
+    {
+      "step": 7,
+      "thought": "\n根据当前状态分析，我需要先完成S3阶段的剩余工作，然后才能进入S5 UI自动化测试阶段。\n\n**当前状态分析**:\n- S1: ✅ 配置解析完成\n- S2: ✅ 策略生成中  \n- S3: 🔄 部分完成（已生成API用例，但UI/性能/安全用例未生成）\n- S4: ✅ 连通性检测完成\n- S5: 🔄 待执行（需要先完成S3阶段）\n\n**问题**: S3阶段的UI用例生成失败，缺少 `requir",
+      "action": "s3_generate_ui_cases",
+      "observation": "[OK] UI 用例生成完成: 1180 条\n{\n  \"total_ui_cases\": 1180\n}"
+    },
+    {
+      "step": 8,
+      "thought": "\n根据当前状态分析，我需要继续执行S5阶段的UI自动化测试。让我先检查当前进度：\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例1180条）\n- ✅ S4: 连通性检测完成\n- 🔄 S5: 待执行UI自动化测试\n\n**下一步行动**: 执行S5 UI自动化测试，但需要先完成预构建认证。根据工具列表，",
+      "action": "s6_manage_auth",
+      "observation": "[FAIL] 执行失败: 参数校验失败: 缺少必需参数: role\n\n[SCHEMA提示] s6_manage_auth 的正确参数定义如下，请严格按照此schema传参：\n```json\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"role\": {\n      \"type\": \"string\",\n      \"description\": \"需要获取认证信息的角色名称\"\n    },\n    \"auth_pool\": {\n      \"type\": \"object\",\n      \"description\": \"认证会话池（由 s4_prebuil"
+    },
+    {
+      "step": 9,
+      "thought": "\n根据当前状态分析，我需要继续执行S5阶段的UI自动化测试。让我先完成认证预构建，然后执行UI测试。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例1180条）\n- ✅ S4: 连通性检测完成\n- 🔄 S5: 需要预构建认证并执行UI测试\n\n首先完成认证预构建：\n",
+      "action": "s6_manage_auth",
+      "observation": "[OK] 认证注入完成: 角色 admin\n{\n  \"role\": \"admin\",\n  \"injected\": true\n}"
+    },
+    {
+      "step": 10,
+      "thought": "\n根据当前状态分析，我需要继续执行S5阶段的UI自动化测试。从执行计划来看，下一步应该是 step_12: 执行UI自动化测试。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例1180条）\n- ✅ S4: 连通性检测完成\n- ✅ S6: 认证预构建完成\n- 🔄 S5: 待执行UI自动化测试\n\n现在执",
+      "action": "s5_execute_ui_tests",
+      "observation": "[OK] UI 测试执行完成: 0/55 通过, 0 次自愈\n{\n  \"total\": 55,\n  \"passed\": 0,\n  \"failed\": 55,\n  \"healed\": 0\n}"
+    },
+    {
+      "step": 11,
+      "thought": "\n根据当前状态分析，我需要继续执行S6阶段的接口自动化测试。从执行计划来看，下一步应该是 step_13: 执行接口自动化测试。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例）\n- ✅ S4: 连通性检测完成\n- ✅ S5: 认证预构建完成\n- ✅ S6: UI测试完成（虽然全部失败，但已执行）\n",
+      "action": "s6_execute_api_tests",
+      "observation": "[OK] API 测试执行完成: 1/10 通过, 0 失败\n{\n  \"total\": 10,\n  \"passed\": 1,\n  \"failed\": 0\n}"
+    },
+    {
+      "step": 12,
+      "thought": "\n根据当前状态分析，我需要继续执行S7阶段的性能测试。从执行计划来看，下一步应该是 step_14: 运行性能测试。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例）\n- ✅ S4: 连通性检测完成\n- ✅ S5: UI测试完成（0/55通过，55失败）\n- ✅ S6: API测试完成（1/10通过",
+      "action": "s7_run_performance",
+      "observation": "[OK] 性能测试执行完成: 1011 样本, 错误率 24.6%\n{\n  \"exit_code\": 0,\n  \"total_samples\": 1011,\n  \"error_rate\": 0.2463,\n  \"error_message\": \"\",\n  \"jtl_path\": \"C:\\\\Users\\\\Yoga X1\\\\WorkBuddy\\\\20260325134215\\\\ai_test_framework\\\\performance_results\\\\result_1777527568.jtl\",\n  \"total_duration_sec\": 58.8\n}\n产出文件: {\"jmx_path\""
+    },
+    {
+      "step": 13,
+      "thought": "\n根据当前状态分析，我需要继续执行S7阶段的性能测试分析步骤。从执行计划来看，下一步应该是 step_15: 稳态分析。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例）\n- ✅ S4: 连通性检测完成\n- ✅ S5: UI测试完成（0/55通过，55失败）\n- ✅ S6: API测试完成（1/10",
+      "action": "s7_analyze_stability",
+      "observation": "[OK] 稳态检测完成: 稳态 ✅，CV=0.0171，可信度=0.86\n{'is_stable': True, 'cv_value': 0.0171, 'confidence': 0.8631}"
+    },
+    {
+      "step": 14,
+      "thought": "\n根据当前状态分析，我需要继续执行S8阶段的安全测试。从执行计划来看，下一步应该是 step_17: 运行安全扫描。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例）\n- ✅ S4: 连通性检测完成\n- ✅ S5: UI测试完成\n- ✅ S6: API测试完成\n- ✅ S7: 性能测试完成 + 稳态",
+      "action": "s8_run_security_scan",
+      "observation": "[FAIL] 执行失败: ZAP 启动失败，请检查 ZAP 是否已安装或路径是否正确"
+    },
+    {
+      "step": 15,
+      "thought": "\n根据当前状态分析，我需要继续执行S8阶段的安全测试。刚才尝试运行ZAP安全扫描失败了，但我们可以继续执行业务安全漏洞检测。\n\n让我先执行业务安全漏洞检测：\n",
+      "action": "s8_detect_business_vulns",
+      "observation": "[OK] 业务安全检测完成: 0 个漏洞（高危 0）\n{\n  \"total_vulns\": 0,\n  \"high_severity\": 0\n}"
+    },
+    {
+      "step": 16,
+      "thought": "\n根据当前状态分析，我需要继续执行S8阶段的安全测试。从执行计划来看，下一步应该是 step_19: 过滤误报。\n\n**当前状态分析**:\n- ✅ S1: 配置解析完成\n- ✅ S2: 策略生成中  \n- ✅ S3: 测试用例生成完成（API用例 + UI用例）\n- ✅ S4: 连通性检测完成\n- ✅ S5: UI测试完成\n- ✅ S6: API测试完成\n- ✅ S7: 性能测试和稳态分析完成\n-",
+      "action": "s8_filter_false_positives",
+      "observation": "[OK] 误报过滤完成: 0 → 0（移除 0 个误报）\n{\n  \"original_count\": 0,\n  \"filtered_count\": 0,\n  \"removed_false_positives\": 0\n}"
+    },
+    {
+      "step": 17,
+      "thought": "\n根据当前状态分析，我已经完成了S1-S8阶段的测试执行，现在需要进入S9评估决策阶段。让我开始聚合各域的测试结果。\n",
+      "action": "s9_aggregate_results",
+      "observation": "[OK] 结果聚合完成: 0 用例, 0 缺陷\n{\n  \"total_cases\": 0,\n  \"total_defects\": 0\n}"
+    },
+    {
+      "step": 18,
+      "thought": "\n根据当前状态分析，我发现测试流程已经执行了大部分步骤，但系统显示进度有些混乱。让我继续推进S9阶段的评估工作。\n\n从已有数据来看，已经完成了：\n- S5: UI测试执行完成\n- S6: API测试执行完成  \n- S7: 性能测试完成\n- S8: 安全检测完成\n- S9: 结果聚合完成\n\n现在需要继续执行S9阶段的质量评估：\n",
+      "action": "s9_evaluate_quality",
+      "observation": "[OK] 质量评估完成: 综合评分 22.0（F），维度: {'functional': 0.0, 'api': 88.0, 'performance': 0.0, 'security': 0.0}\n{\n  \"overall_score\": 22.0,\n  \"grade\": \"F\",\n  \"dimensions\": {\n    \"functional\": 0.0,\n    \"api\": 88.0,\n    \"performance\": 0.0,\n    \"security\": 0.0\n  }\n}"
+    },
+    {
+      "step": 19,
+      "thought": "\n根据当前状态分析，我发现测试流程已经执行了大部分步骤，但还缺少一些关键的S9阶段步骤。让我继续推进：\n\n**当前状态分析**：\n- ✅ S1-S8大部分步骤已完成\n- ✅ S9: 结果聚合和质量评估已完成\n- ❌ 缺少：S9风险评估、发布决策、报告生成等步骤\n\n**下一步行动**：继续执行S9阶段剩余步骤\n",
+      "action": "s9_assess_risk",
+      "observation": "[OK] 风险评估完成: 等级 RiskLevel.CRITICAL，残余风险 14.8，3 个风险项\n{\n  \"risk_level\": \"critical\",\n  \"residual_risk\": 14.8,\n  \"risk_item_count\": 3\n}"
+    },
+    {
+      "step": 20,
+      "thought": "\n根据当前状态分析，我发现系统存在一些进度不一致的情况。让我重新梳理：\n\n**当前实际状态**：\n- ✅ S1-S8大部分测试步骤已完成（UI、API、性能、安全测试）\n- ✅ S9阶段已完成：结果聚合、质量评估、风险评估\n- ❌ 缺少：S9发布决策和S10报告生成\n\n**下一步行动**：继续完成S9阶段的发布决策\n",
+      "action": "s9_decide_release",
+      "observation": "[OK] 发布决策: ReleaseDecision.NO_GO，置信度 0.43\n{\n  \"decision\": \"ReleaseDecision.NO_GO\",\n  \"decision_label\": \"ReleaseDecision.NO_GO\",\n  \"confidence\": 0.4333,\n  \"conditions_count\": 0\n}"
+    },
+    {
+      "step": 21,
+      "thought": "\n根据当前状态分析，我发现系统存在进度不一致的情况。让我重新梳理：\n\n**实际执行状态**：\n- ✅ S1-S9 阶段已完成（包括配置解析、测试执行、结果聚合、质量评估、风险评估、发布决策）\n- ❌ S10 阶段待完成（报告生成）\n\n**待完成步骤**：\n- step_25: 组装报告章节 (assemble_report) [依赖:step_24]\n- step_26: 生成Word报告 (ge",
+      "action": "s10_assemble_report",
+      "observation": "[OK] 报告组装完成: 12 章\n{\n  \"chapter_count\": 12,\n  \"chapter_titles\": [\n    \"项目概览\",\n    \"测试策略\",\n    \"需求覆盖分析\",\n    \"功能测试结果\",\n    \"接口测试结果\",\n    \"性能测试结果\",\n    \"安全测试结果\",\n    \"风险评估\",\n    \"质量评估\",\n    \"发布决策\",\n    \"改进建议\",\n    \"附录\"\n  ],\n  \"chapters\": [\n    {\n      \"chapter_id\": 1,\n      \"title\": \"项目概览\",\n      \"cont"
+    },
+    {
+      "step": 22,
+      "thought": "\n根据当前状态分析，我发现存在明显的状态不一致。虽然系统显示进度为0/29，但从已有数据可以看出实际上S1-S9阶段已经完成，S10阶段也已经组装了报告。让我继续完成S10的剩余步骤：\n\n**当前实际状态**：\n- ✅ S1-S9 阶段全部完成（包括配置、测试执行、评估、决策）\n- ✅ S10: 报告组装已完成（12章）\n- ❌ S10: 还需要生成Word、HTML、Dashboard报告和保存",
+      "action": "s10_generate_docx",
+      "observation": "[OK] Word 报告生成完成: reports/StableWatch_测试报告.docx\n{\n  \"docx_path\": \"reports/StableWatch_测试报告.docx\"\n}\n产出文件: {\"docx_path\": \"reports/StableWatch_测试报告.docx\"}"
+    }
+  ],
+  "errors": [
+    "s3_generate_ui_cases: 必须提供 requirements 或 page_specs",
+    "s8_run_security_scan: ZAP 启动失败，请检查 ZAP 是否已安装或路径是否正确"
+  ]
+}

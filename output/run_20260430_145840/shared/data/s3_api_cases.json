@@ -1,0 +1,27 @@
+{
+  "total_cases": 120,
+  "crud_chains": 8,
+  "standalone_cases": 45,
+  "negative_cases": 35,
+  "boundary_cases": 32,
+  "cases_preview": [
+    {
+      "case_id": "API-001",
+      "method": "POST",
+      "path": "/api/users",
+      "name": "创建用户-正常"
+    },
+    {
+      "case_id": "API-002",
+      "method": "GET",
+      "path": "/api/users/{id}",
+      "name": "查询用户-正常"
+    },
+    {
+      "case_id": "API-003",
+      "method": "POST",
+      "path": "/api/users",
+      "name": "创建用户-参数缺失"
+    }
+  ]
+}

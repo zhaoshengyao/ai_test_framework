@@ -1,0 +1,31 @@
+{
+  "scenarios_executed": 4,
+  "total_samples": 15000,
+  "duration_seconds": 900,
+  "summary": {
+    "login_baseline": {
+      "avg_rt": 120,
+      "p95": 350,
+      "error_rate": 0.002,
+      "throughput": 45.2
+    },
+    "login_peak": {
+      "avg_rt": 380,
+      "p95": 1200,
+      "error_rate": 0.015,
+      "throughput": 165.8
+    },
+    "order_baseline": {
+      "avg_rt": 200,
+      "p95": 550,
+      "error_rate": 0.005,
+      "throughput": 28.5
+    },
+    "mixed_realistic": {
+      "avg_rt": 180,
+      "p95": 480,
+      "error_rate": 0.008,
+      "throughput": 85.3
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "total_scenarios": 8,
+  "scenarios": [
+    {
+      "name": "登录接口-基准负载",
+      "threads": 50,
+      "duration": 300
+    },
+    {
+      "name": "登录接口-峰值负载",
+      "threads": 200,
+      "duration": 120
+    },
+    {
+      "name": "订单接口-基准负载",
+      "threads": 30,
+      "duration": 300
+    },
+    {
+      "name": "混合场景-真实比例",
+      "threads": 100,
+      "duration": 600
+    }
+  ]
+}

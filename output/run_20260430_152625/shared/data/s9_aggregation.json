@@ -1,0 +1,25 @@
+{
+  "domains": {
+    "functional": {
+      "pass_rate": 0.911,
+      "total": 45,
+      "passed": 41
+    },
+    "api": {
+      "pass_rate": 0.933,
+      "total": 120,
+      "passed": 112
+    },
+    "performance": {
+      "pass_rate": 0.75,
+      "total": 4,
+      "passed": 3
+    },
+    "security": {
+      "high_vulns": 5,
+      "medium_vulns": 10,
+      "low_vulns": 14
+    }
+  },
+  "overall_pass_rate": 0.922
+}

@@ -1,0 +1,709 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1777452907088,127,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,2,2,http://192.168.2.159:8000/api/auth/login,118,0,63
+1777452907813,14,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,3,3,http://192.168.2.159:8000/api/auth/login,13,0,1
+1777452908893,112,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,4,4,http://192.168.2.159:8000/api/auth/login,111,0,1
+1777452908223,952,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,4,4,http://192.168.2.159:8000/api/devices/,11,0,0
+1777452908223,11,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,4,4,http://192.168.2.159:8000/api/devices,11,0,0
+1777452908236,939,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,4,4,http://192.168.2.159:8000/api/devices/,939,0,1
+1777452908834,689,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,4,4,http://192.168.2.159:8000/api/devices/,79,0,0
+1777452908834,79,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,4,4,http://192.168.2.159:8000/api/devices,79,0,0
+1777452908914,609,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,4,4,http://192.168.2.159:8000/api/devices/,608,0,0
+1777452909867,15,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,5,5,http://192.168.2.159:8000/api/auth/login,14,0,1
+1777452910177,15,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,5,5,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452910524,10,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,5,5,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452910006,541,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,5,5,http://192.168.2.159:8000/api/devices/,47,0,0
+1777452910006,47,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,5,5,http://192.168.2.159:8000/api/devices,47,0,0
+1777452910053,494,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,5,5,http://192.168.2.159:8000/api/devices/,494,0,1
+1777452910806,11,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,6,6,http://192.168.2.159:8000/api/auth/login,11,0,1
+1777452911193,13,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,6,6,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452910897,446,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,6,6,http://192.168.2.159:8000/api/devices/,12,0,0
+1777452910897,12,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,6,6,http://192.168.2.159:8000/api/devices,12,0,0
+1777452910910,433,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,6,6,http://192.168.2.159:8000/api/devices/,433,0,1
+1777452911536,13,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,6,6,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452911549,11,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,6,6,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452911800,14,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,7,7,http://192.168.2.159:8000/api/auth/login,14,0,1
+1777452911830,487,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,7,7,http://192.168.2.159:8000/api/devices/,18,0,0
+1777452911830,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,7,7,http://192.168.2.159:8000/api/devices,18,0,0
+1777452911849,468,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,7,7,http://192.168.2.159:8000/api/devices/,468,0,1
+1777452912343,17,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,7,7,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452912561,19,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,7,7,http://192.168.2.159:8000/api/auth/login,19,0,0
+1777452912207,510,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,7,7,http://192.168.2.159:8000/api/devices/,11,0,0
+1777452912207,11,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,7,7,http://192.168.2.159:8000/api/devices,11,0,0
+1777452912218,499,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,7,7,http://192.168.2.159:8000/api/devices/,499,0,1
+1777452912812,28,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,8,8,http://192.168.2.159:8000/api/auth/login,28,0,1
+1777452912549,600,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,8,8,http://192.168.2.159:8000/api/devices/,38,0,0
+1777452912549,38,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,8,8,http://192.168.2.159:8000/api/devices,38,0,0
+1777452912587,562,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,8,8,http://192.168.2.159:8000/api/devices/,562,0,1
+1777452913319,12,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,8,8,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452912825,521,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,8,8,http://192.168.2.159:8000/api/devices/,19,0,0
+1777452912825,19,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,8,8,http://192.168.2.159:8000/api/devices,19,0,0
+1777452912844,502,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,8,8,http://192.168.2.159:8000/api/devices/,502,0,1
+1777452913361,13,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,8,8,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452913721,13,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,8,8,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452913823,69,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,9,9,http://192.168.2.159:8000/api/auth/login,69,0,3
+1777452913581,502,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,9,9,http://192.168.2.159:8000/api/devices/,13,0,0
+1777452913581,13,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,9,9,http://192.168.2.159:8000/api/devices,13,0,0
+1777452913594,489,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,9,9,http://192.168.2.159:8000/api/devices/,489,0,1
+1777452914150,15,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,9,9,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452914332,15,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,9,9,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452914347,13,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,9,9,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452913849,592,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,9,9,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452913849,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,9,9,http://192.168.2.159:8000/api/devices,17,0,0
+1777452913866,575,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,9,9,http://192.168.2.159:8000/api/devices/,575,0,1
+1777452914735,14,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,9,9,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452914374,457,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,15,0,0
+1777452914374,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,15,0,0
+1777452914389,442,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,442,0,1
+1777452914822,21,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,21,0,1
+1777452915085,13,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452915166,13,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452915360,21,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452915442,14,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452914901,617,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,47,0,0
+1777452914901,47,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,47,0,0
+1777452914949,569,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,568,0,1
+1777452915835,22,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452915347,533,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,18,0,0
+1777452915347,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,18,0,0
+1777452915365,515,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,515,0,2
+1777452915828,68,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,67,0,1
+1777452916113,20,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,19,0,0
+1777452915751,733,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,20,0,0
+1777452915751,20,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,20,0,0
+1777452915771,713,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,713,0,1
+1777452916470,34,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,34,0,0
+1777452916533,21,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452915850,805,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,35,0,0
+1777452915850,35,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,35,0,0
+1777452915885,770,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,770,0,1
+1777452916191,699,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,49,0,0
+1777452916191,49,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,49,0,0
+1777452916240,650,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,650,0,1
+1777452916871,22,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,21,0,0
+1777452916886,21,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452916393,649,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,29,0,0
+1777452916393,29,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777452916422,620,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,620,0,2
+1777452916901,578,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,35,0,0
+1777452916901,35,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,35,0,0
+1777452916937,542,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,542,0,0
+1777452917490,19,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,19,0,0
+1777452917567,28,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,28,0,0
+1777452917660,19,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,19,0,0
+1777452917134,583,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,23,0,0
+1777452917134,23,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,23,0,0
+1777452917158,559,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,559,0,1
+1777452917896,28,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,28,0,0
+1777452917912,22,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,22,0,0
+1777452918053,20,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452917506,583,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,32,0,0
+1777452917506,32,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,32,0,0
+1777452917538,551,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,551,0,1
+1777452917896,541,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,42,0,0
+1777452917896,42,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,42,0,0
+1777452917939,498,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,498,0,1
+1777452918488,14,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452918519,13,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452918691,12,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452918737,12,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452918925,16,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452919080,14,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452919095,16,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452918597,789,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,85,0,0
+1777452918597,85,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,85,0,0
+1777452918683,703,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,703,0,1
+1777452919451,15,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452919514,13,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452918941,798,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,182,0,0
+1777452918941,182,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,182,0,0
+1777452919123,616,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,616,0,1
+1777452919761,14,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452920118,24,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,24,0,0
+1777452919547,775,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,22,0,0
+1777452919547,22,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,22,0,0
+1777452919569,753,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,753,0,1
+1777452920400,24,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,24,0,0
+1777452920478,14,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452919715,847,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,28,0,0
+1777452919715,28,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,28,0,0
+1777452919743,819,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,819,0,2
+1777452920742,17,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,17,0,0
+1777452919947,913,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,24,0,0
+1777452919947,24,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,24,0,0
+1777452919971,889,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,889,0,1
+1777452920103,980,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,68,0,0
+1777452920103,68,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,68,0,0
+1777452920172,911,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,911,0,1
+1777452921326,18,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452920541,815,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,111,0,0
+1777452920541,111,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,111,0,0
+1777452920653,703,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,703,0,1
+1777452920788,650,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,35,0,0
+1777452920788,35,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,35,0,0
+1777452920824,614,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,614,0,1
+1777452921435,17,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,17,0,0
+1777452921578,14,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452921157,534,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,24,0,0
+1777452921157,24,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,24,0,0
+1777452921181,510,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,510,0,1
+1777452921763,15,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452921872,15,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452922087,14,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452921498,661,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,24,0,0
+1777452921498,24,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,24,0,0
+1777452921522,637,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,637,0,1
+1777452922354,18,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,18,0,0
+1777452922370,13,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452922447,11,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452922599,15,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452922707,13,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452922895,13,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452922462,592,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,12,0,0
+1777452922462,12,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,12,0,0
+1777452922474,580,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,580,0,1
+1777452923110,15,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452923172,13,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452922784,571,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,22,0,0
+1777452922784,22,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,22,0,0
+1777452922807,548,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,548,0,1
+1777452923390,11,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452923468,14,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452923732,15,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452924062,13,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452923374,748,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452923374,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452923402,720,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,720,0,1
+1777452924189,18,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,18,0,0
+1777452924362,27,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,26,0,0
+1777452923624,792,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452923624,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452923640,776,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,776,0,1
+1777452923919,747,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,33,0,0
+1777452923919,33,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,33,0,0
+1777452923952,714,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,714,0,1
+1777452924128,973,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,38,0,0
+1777452924128,38,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,38,0,0
+1777452924166,935,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,935,0,1
+1777452925088,30,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,30,0,0
+1777452925134,18,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452924408,835,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,32,0,0
+1777452924408,32,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,32,0,0
+1777452924441,802,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,801,0,1
+1777452925394,12,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452924485,948,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,32,0,0
+1777452924485,32,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,32,0,0
+1777452924517,916,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,916,0,1
+1777452925427,21,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452924756,857,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452924756,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452924783,830,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,830,0,1
+1777452925671,16,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452925212,588,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,32,0,0
+1777452925212,32,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,32,0,0
+1777452925245,555,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,555,0,1
+1777452926109,15,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452926157,26,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,26,0,0
+1777452926248,13,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452926436,12,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452926450,14,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452926125,488,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,15,0,0
+1777452926125,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,15,0,0
+1777452926141,472,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,472,0,1
+1777452926621,13,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452926697,12,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452926808,12,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452927139,13,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452927265,16,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452926419,1004,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,15,0,0
+1777452926419,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,15,0,0
+1777452926435,988,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,988,0,1
+1777452927450,13,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452927619,18,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452927650,20,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452927186,577,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,18,0,0
+1777452927186,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,18,0,0
+1777452927204,559,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,559,0,1
+1777452927834,23,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,23,0,0
+1777452927465,847,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452927465,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452927481,831,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,831,0,1
+1777452928440,12,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452928644,20,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452927711,988,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,34,0,0
+1777452927711,34,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,34,0,0
+1777452927745,954,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,954,0,1
+1777452928767,22,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452929324,32,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,32,0,0
+1777452929459,20,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452928159,1425,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,63,0,0
+1777452928159,63,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,63,0,0
+1777452928223,1361,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1360,0,1
+1777452928283,1378,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,86,0,0
+1777452928283,86,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,86,0,0
+1777452928369,1292,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1292,0,1
+1777452929705,17,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,17,0,0
+1777452929797,24,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,24,0,0
+1777452928469,1468,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,349,0,0
+1777452928469,349,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,349,0,0
+1777452928818,1119,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1119,0,1
+1777452928677,1318,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,319,0,0
+1777452928677,319,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,319,0,0
+1777452928996,999,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,998,0,1
+1777452928859,1162,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,386,0,0
+1777452928859,386,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,386,0,0
+1777452929245,776,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,776,0,1
+1777452929675,624,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,48,0,0
+1777452929675,48,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777452929724,575,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,575,0,2
+1777452930369,9,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,9,0,0
+1777452930589,13,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452930665,8,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,8,0,0
+1777452930727,8,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452930494,471,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,8,0,0
+1777452930494,8,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,8,0,0
+1777452930502,463,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,463,0,2
+1777452930945,20,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452931008,10,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452931040,14,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452931313,14,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452930836,506,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,14,0,0
+1777452930836,14,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,14,0,0
+1777452930850,492,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,491,0,1
+1777452931612,12,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452931675,13,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452931393,535,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,29,0,0
+1777452931393,29,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777452931423,505,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,505,0,0
+1777452931980,23,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,23,0,0
+1777452931980,23,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452932027,12,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452932057,11,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452931736,483,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,9,0,0
+1777452931736,9,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,9,0,0
+1777452931745,474,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,474,0,2
+1777452932334,14,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452932350,12,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452932942,15,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452933003,35,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,35,0,0
+1777452933219,23,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452932631,626,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,18,0,0
+1777452932631,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,18,0,0
+1777452932649,608,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,608,0,1
+1777452932695,669,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,20,0,0
+1777452932695,20,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,20,0,0
+1777452932715,649,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,649,0,1
+1777452933376,16,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452933004,982,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,37,0,0
+1777452933004,37,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,37,0,0
+1777452933041,945,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,945,0,1
+1777452933961,27,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,27,0,0
+1777452933053,1098,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,53,0,0
+1777452933053,53,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,53,0,0
+1777452933106,1045,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1044,0,1
+1777452933081,1131,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,35,0,0
+1777452933081,35,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,35,0,0
+1777452933116,1096,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1096,0,1
+1777452934364,54,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,54,0,0
+1777452934253,165,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,165,0,0
+1777452934269,157,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,157,0,0
+1777452933358,1164,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,48,0,0
+1777452933358,48,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777452933407,1115,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1115,0,0
+1777452934039,837,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,114,0,0
+1777452934039,114,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,114,0,0
+1777452934153,723,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,723,0,1
+1777452934986,15,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452934394,696,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,169,0,0
+1777452934394,169,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,169,0,0
+1777452934564,526,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,526,0,0
+1777452935161,10,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452935225,11,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452935425,27,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,26,0,0
+1777452935441,22,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,22,0,0
+1777452935536,22,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452935002,704,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,47,0,0
+1777452935002,47,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,47,0,0
+1777452935049,657,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,656,0,2
+1777452935890,13,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452935425,562,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,42,0,0
+1777452935425,42,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,42,0,0
+1777452935467,520,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,520,0,1
+1777452936014,13,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452936093,11,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452936172,11,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452936250,11,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452936563,14,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452936719,13,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452936905,18,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,18,0,0
+1777452936998,12,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452937120,23,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,23,0,0
+1777452936453,787,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,40,0,0
+1777452936453,40,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777452936493,747,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,747,0,1
+1777452936468,956,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452936468,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452936495,929,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,928,0,1
+1777452937745,27,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,27,0,0
+1777452938025,12,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452937042,1042,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,40,0,0
+1777452937042,40,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777452937083,1001,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1001,0,1
+1777452937198,988,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452937198,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452937215,971,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,971,0,1
+1777452938243,14,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452937278,1039,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,26,0,0
+1777452937278,26,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,26,0,0
+1777452937304,1013,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1013,0,1
+1777452938432,11,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452937589,979,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,54,0,0
+1777452937589,54,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,54,0,0
+1777452937644,924,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,924,0,0
+1777452937932,794,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,72,0,0
+1777452937932,72,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,72,0,0
+1777452938004,722,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,722,0,1
+1777452938150,650,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,41,0,0
+1777452938150,41,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,41,0,0
+1777452938191,609,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,609,0,1
+1777452939087,12,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452939199,10,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452939262,14,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,14,0,0
+1777452939324,43,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,43,0,0
+1777452939447,17,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,17,0,0
+1777452938774,785,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,30,0,0
+1777452938774,30,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,30,0,0
+1777452938804,755,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,755,0,1
+1777452939570,13,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452939727,12,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452939804,13,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452939041,828,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,107,0,0
+1777452939041,107,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,107,0,0
+1777452939148,721,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,721,0,1
+1777452940103,18,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,18,0,0
+1777452940214,10,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452940369,12,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452940572,13,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452940588,13,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452940745,11,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452940825,20,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452940870,12,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452940291,965,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,24,0,0
+1777452940291,24,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,24,0,0
+1777452940315,941,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,941,0,1
+1777452940479,839,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,81,0,0
+1777452940479,81,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,81,0,0
+1777452940561,757,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,757,0,1
+1777452941597,19,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,19,0,0
+1777452941896,22,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,22,0,0
+1777452941133,1090,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,44,0,0
+1777452941133,44,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,44,0,0
+1777452941177,1046,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1045,0,1
+1777452942271,12,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452941225,1113,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452941225,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452941253,1085,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1085,0,0
+1777452942326,35,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,35,0,0
+1777452941394,970,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452941394,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452941421,943,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,943,0,1
+1777452943234,22,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452943292,46,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,46,0,0
+1777452943339,23,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452943369,30,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,30,0,0
+1777452943369,50,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,50,0,0
+1777452941612,1965,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,245,0,0
+1777452941612,245,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,245,0,0
+1777452941857,1720,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1720,0,1
+1777452944260,10,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452944366,29,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,29,0,0
+1777452944428,35,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,35,0,0
+1777452941770,2756,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,217,0,0
+1777452941770,217,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,217,0,0
+1777452941987,2539,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2539,0,1
+1777452941847,2707,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,150,0,0
+1777452941847,150,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,150,0,0
+1777452941998,2556,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2555,0,0
+1777452942625,1945,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,237,0,0
+1777452942625,237,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,237,0,0
+1777452942862,1708,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1708,0,1
+1777452944583,14,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452942918,1741,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,130,0,0
+1777452942918,130,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,130,0,0
+1777452943048,1611,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1610,0,1
+1777452944351,686,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,48,0,0
+1777452944351,48,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777452944400,637,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,637,0,0
+1777452944413,665,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,62,0,0
+1777452944413,62,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,62,0,0
+1777452944476,602,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,602,0,0
+1777452945527,10,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452945559,18,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452945575,23,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452945607,10,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452945668,13,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452945278,634,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452945278,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452945295,617,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,617,0,1
+1777452946042,23,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452945402,673,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,9,0,0
+1777452945402,9,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,9,0,0
+1777452945411,664,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,664,0,1
+1777452946085,15,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452945465,705,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452945465,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452945482,688,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,688,0,1
+1777452946551,8,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452946583,11,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452946599,12,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452946694,16,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452946924,16,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452946630,455,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,13,0,0
+1777452946630,13,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,13,0,0
+1777452946643,442,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,442,0,1
+1777452947079,20,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,20,0,0
+1777452947079,20,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452947111,8,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452947173,9,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,9,0,0
+1777452947947,21,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,21,0,0
+1777452948089,13,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452948107,32,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,32,0,0
+1777452948197,44,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,44,0,0
+1777452947564,790,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452947564,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452947580,774,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,774,0,1
+1777452947596,815,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,22,0,0
+1777452947596,22,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,22,0,0
+1777452947619,792,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,792,0,0
+1777452947628,802,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,31,0,0
+1777452947628,31,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,31,0,0
+1777452947659,771,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,771,0,1
+1777452947719,745,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,11,0,0
+1777452947719,11,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,11,0,0
+1777452947730,734,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,734,0,1
+1777452948134,710,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,21,0,0
+1777452948134,21,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,21,0,0
+1777452948155,689,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,689,0,2
+1777452948105,765,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,36,0,0
+1777452948105,36,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,36,0,0
+1777452948142,728,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,728,0,0
+1777452949107,16,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452949356,10,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452949418,14,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452949434,21,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452949466,23,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452948983,641,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,12,0,0
+1777452948983,12,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,12,0,0
+1777452948995,629,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,629,0,1
+1777452949154,633,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,13,0,0
+1777452949154,13,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,13,0,0
+1777452949167,620,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,620,0,1
+1777452949848,21,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452949247,623,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,11,0,0
+1777452949247,11,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,11,0,0
+1777452949258,612,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,612,0,1
+1777452949878,13,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452950379,9,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,9,0,0
+1777452950443,12,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452950458,8,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452950490,15,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,15,0,0
+1777452950132,447,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,13,0,0
+1777452950132,13,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,13,0,0
+1777452950145,434,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,434,0,1
+1777452950633,15,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452950791,7,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,7,0,0
+1777452950885,23,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,23,0,0
+1777452950885,24,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,23,0,0
+1777452950899,21,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,21,0,0
+1777452951583,21,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452951662,7,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,7,0,0
+1777452951801,29,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,29,0,0
+1777452951920,47,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,47,0,0
+1777452951403,727,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,9,0,0
+1777452951403,9,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,9,0,0
+1777452951412,718,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,718,0,1
+1777452951462,785,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,14,0,0
+1777452951462,14,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,14,0,0
+1777452951477,770,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,770,0,1
+1777452951477,801,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452951477,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452951494,784,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,784,0,1
+1777452951507,825,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,29,0,0
+1777452951507,29,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777452951536,796,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,796,0,1
+1777452951920,659,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,28,0,0
+1777452951920,28,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,28,0,0
+1777452951948,631,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,631,0,1
+1777452951935,672,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,42,0,0
+1777452951935,42,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,42,0,0
+1777452951978,629,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,629,0,0
+1777452952613,13,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452953143,21,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,21,0,0
+1777452953252,18,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452953283,22,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452953345,16,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452952683,856,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452952683,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452952710,829,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,829,0,1
+1777452953591,13,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452953622,15,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452952831,861,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,81,0,0
+1777452952831,81,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,81,0,0
+1777452952913,779,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,779,0,1
+1777452952974,883,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,23,0,0
+1777452952974,23,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,23,0,0
+1777452952998,859,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,859,0,0
+1777452954169,13,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452953637,585,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,21,0,0
+1777452953637,21,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,21,0,0
+1777452953658,564,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,564,0,1
+1777452954274,12,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452954305,12,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452954368,8,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452954542,10,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452954606,10,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452954637,10,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452954699,10,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452954859,13,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452955234,13,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452955558,25,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,25,0,0
+1777452955714,59,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,59,0,0
+1777452955881,37,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,37,0,0
+1777452955185,817,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452955185,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452955201,801,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,801,0,1
+1777452955324,918,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,26,0,0
+1777452955324,26,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,26,0,0
+1777452955350,892,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,892,0,1
+1777452955293,971,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,12,0,0
+1777452955293,12,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,12,0,0
+1777452955306,958,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,958,0,0
+1777452956250,26,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,26,0,0
+1777452955385,925,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,34,0,0
+1777452955385,34,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,34,0,0
+1777452955419,891,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,891,0,1
+1777452955620,858,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,23,0,0
+1777452955620,23,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,23,0,0
+1777452955644,834,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,834,0,0
+1777452955652,840,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,0
+1777452955652,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,0
+1777452955668,824,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,824,0,1
+1777452957016,20,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452956593,671,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,15,0,0
+1777452956593,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,15,0,0
+1777452956609,655,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,655,0,0
+1777452957264,13,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452957291,20,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452957324,12,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452957483,20,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452957498,18,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,18,0,0
+1777452956781,892,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452956781,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452956798,875,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,875,0,1
+1777452956926,1128,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,56,0,0
+1777452956926,56,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,56,0,0
+1777452956982,1072,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1072,0,1
+1777452958046,21,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,21,0,0
+1777452957279,938,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,89,0,0
+1777452957279,89,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,89,0,0
+1777452957369,848,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,848,0,0
+1777452958277,11,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,11,0,0
+1777452958292,11,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452958322,12,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452958338,11,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,11,0,0
+1777452958506,8,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452958521,6,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,6,0,0
+1777452958687,13,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452959062,8,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,8,0,0
+1777452959217,13,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452959296,8,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,8,0,0
+1777452959077,615,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,7,0,0
+1777452959077,7,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,7,0,0
+1777452959084,608,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,608,0,1
+1777452959714,27,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,27,0,0
+1777452960083,36,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,36,0,0
+1777452959311,893,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,15,0,0
+1777452959311,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,15,0,0
+1777452959326,878,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,878,0,1
+1777452960238,22,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,22,0,0
+1777452959341,920,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452959341,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452959368,893,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,893,0,1
+1777452959356,978,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,0
+1777452959356,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,0
+1777452959384,950,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,950,0,1
+1777452959528,930,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,26,0,0
+1777452959528,26,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,26,0,0
+1777452959554,904,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,904,0,1
+1777452959543,943,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,31,0,0
+1777452959543,31,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,31,0,0
+1777452959574,912,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,912,0,1
+1777452960697,14,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,14,0,0
+1777452960316,517,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,23,0,0
+1777452960316,23,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,23,0,0
+1777452960339,494,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,494,0,2
+1777452960743,482,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,19,0,0
+1777452960743,19,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,19,0,0
+1777452960763,462,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,462,0,1
+1777452961215,20,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,20,0,0
+1777452961276,15,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452961336,17,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,17,0,0
+1777452961458,15,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452961490,22,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,22,0,0
+1777452961124,519,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,19,0,0
+1777452961124,19,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,19,0,0
+1777452961143,500,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,500,0,1
+1777452961720,13,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452961261,519,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,29,0,0
+1777452961261,29,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777452961290,490,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,490,0,1
+1777452961842,10,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452962231,12,GET /api/sensors/data,404,Not Found,Thread Group 1-7,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452962246,12,POST /api/auth/login,404,Not Found,Thread Group 1-9,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452962293,6,POST /api/auth/login,404,Not Found,Thread Group 1-1,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,6,0,0
+1777452962356,7,POST /api/auth/login,404,Not Found,Thread Group 1-2,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,7,0,0
+1777452962483,11,POST /api/auth/login,404,Not Found,Thread Group 1-6,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452962515,12,POST /api/auth/login,404,Not Found,Thread Group 1-10,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,12,0,0
+1777452962656,12,GET /api/sensors/data,404,Not Found,Thread Group 1-4,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,12,0,0
+1777452962794,9,GET /api/sensors/data,404,Not Found,Thread Group 1-8,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,9,0,0
+1777452962857,13,POST /api/auth/login,404,Not Found,Thread Group 1-3,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452962734,462,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,9,0,0
+1777452962734,9,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,9,0,0
+1777452962744,452,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,452,0,0
+1777452963243,13,POST /api/auth/login,404,Not Found,Thread Group 1-7,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,13,0,0
+1777452963675,16,POST /api/auth/login,404,Not Found,Thread Group 1-4,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,16,0,0
+1777452963816,36,POST /api/auth/login,404,Not Found,Thread Group 1-8,text,false,,4087,215,10,10,http://192.168.2.159:8000/api/auth/login,36,0,0
+1777452963259,790,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,14,0,0
+1777452963259,14,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,14,0,0
+1777452963274,775,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,775,0,1
+1777452963305,862,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452963305,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452963323,844,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,844,0,1
+1777452963367,821,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452963367,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,0
+1777452963384,804,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,804,0,1
+1777452964199,95,GET /api/sensors/data,404,Not Found,Thread Group 1-5,text,false,,4092,197,10,10,http://192.168.2.159:8000/api/sensors/data,95,0,0
+1777452963502,941,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,28,0,0
+1777452963502,28,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,28,0,0
+1777452963531,912,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,912,0,0
+1777452963534,929,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,38,0,0
+1777452963534,38,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,38,0,0
+1777452963573,890,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,890,0,1
+1777452963876,784,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,42,0,0
+1777452963876,42,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,42,0,0
+1777452963918,742,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,742,0,1
+1777452964262,583,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,48,0,0
+1777452964262,48,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777452964310,535,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,535,0,1
+1777452965062,16,GET /api/sensors/data,404,Not Found,Thread Group 1-9,text,false,,4092,197,9,9,http://192.168.2.159:8000/api/sensors/data,16,0,0
+1777452965172,15,GET /api/sensors/data,404,Not Found,Thread Group 1-1,text,false,,4092,197,8,8,http://192.168.2.159:8000/api/sensors/data,15,0,0
+1777452965189,13,GET /api/sensors/data,404,Not Found,Thread Group 1-2,text,false,,4092,197,7,7,http://192.168.2.159:8000/api/sensors/data,13,0,0
+1777452964697,570,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,6,6,http://192.168.2.159:8000/api/devices/,33,0,0
+1777452964697,33,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,6,6,http://192.168.2.159:8000/api/devices,33,0,0
+1777452964730,537,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,6,6,http://192.168.2.159:8000/api/devices/,537,0,1
+1777452965296,10,POST /api/auth/login,404,Not Found,Thread Group 1-5,text,false,,4087,215,5,5,http://192.168.2.159:8000/api/auth/login,10,0,0
+1777452964866,491,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,4,4,http://192.168.2.159:8000/api/devices/,17,0,0
+1777452964866,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,4,4,http://192.168.2.159:8000/api/devices,17,0,0
+1777452964883,474,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,4,4,http://192.168.2.159:8000/api/devices/,474,0,1
+1777452965455,7,GET /api/sensors/data,404,Not Found,Thread Group 1-6,text,false,,4092,197,3,3,http://192.168.2.159:8000/api/sensors/data,7,0,0
+1777452965472,10,GET /api/sensors/data,404,Not Found,Thread Group 1-10,text,false,,4092,197,2,2,http://192.168.2.159:8000/api/sensors/data,10,0,0
+1777452965675,13,GET /api/sensors/data,404,Not Found,Thread Group 1-3,text,false,,4092,197,1,1,http://192.168.2.159:8000/api/sensors/data,13,0,0

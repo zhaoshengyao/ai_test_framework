@@ -1,0 +1,671 @@
+{
+  "meta": {
+    "checkpoint_id": "checkpoint_005",
+    "task": "Full-chain automated testing, config: projects\\stablewatch_config.yaml",
+    "completed_stages": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "current_stage": "S9",
+    "step_count": 22,
+    "total_tokens": 1840,
+    "timestamp": "2026-04-30T14:58:40.519654",
+    "duration_seconds": 0.1,
+    "mock_mode": true,
+    "config_path": "projects\\stablewatch_config.yaml"
+  },
+  "working_data": {
+    "project_config": {
+      "project_name": "测试项目",
+      "base_url": "https://api.example.com",
+      "project_type": "internal",
+      "tech_stack": [
+        "Python",
+        "Vue3",
+        "PostgreSQL"
+      ],
+      "api_doc_url": "https://api.example.com/docs",
+      "api_doc_type": "openapi"
+    },
+    "requirements": [],
+    "weight_config": {
+      "project_type": "internal",
+      "weights": {
+        "functional": 0.55,
+        "api": 0.25,
+        "performance": 0.1,
+        "security": 0.1
+      }
+    },
+    "classification": {
+      "project_type": "internal",
+      "confidence": 0.78,
+      "suggested_weights": {
+        "functional": 0.55,
+        "api": 0.25,
+        "performance": 0.1,
+        "security": 0.1
+      }
+    },
+    "strategy": {
+      "strategy_type": "risk_based",
+      "test_domains": [
+        "functional",
+        "api",
+        "performance",
+        "security"
+      ],
+      "estimated_cases": {
+        "functional": 45,
+        "api": 120,
+        "performance": 8,
+        "security": 15
+      },
+      "priority_order": [
+        "P0",
+        "P1",
+        "P2"
+      ]
+    },
+    "scope": {
+      "included_domains": [
+        "functional",
+        "api",
+        "performance",
+        "security"
+      ],
+      "excluded_domains": [],
+      "total_cases": 188,
+      "estimated_hours": 4.5
+    },
+    "api_cases": [
+      {
+        "total_cases": 120,
+        "crud_chains": 8,
+        "standalone_cases": 45,
+        "negative_cases": 35,
+        "boundary_cases": 32,
+        "cases_preview": [
+          {
+            "case_id": "API-001",
+            "method": "POST",
+            "path": "/api/users",
+            "name": "创建用户-正常"
+          },
+          {
+            "case_id": "API-002",
+            "method": "GET",
+            "path": "/api/users/{id}",
+            "name": "查询用户-正常"
+          },
+          {
+            "case_id": "API-003",
+            "method": "POST",
+            "path": "/api/users",
+            "name": "创建用户-参数缺失"
+          }
+        ]
+      }
+    ],
+    "ui_cases": [
+      {
+        "total_cases": 45,
+        "page_coverage": 6,
+        "cases_preview": [
+          {
+            "case_id": "UI-001",
+            "page": "/login",
+            "name": "登录流程-正常登录"
+          },
+          {
+            "case_id": "UI-002",
+            "page": "/login",
+            "name": "登录流程-错误密码"
+          },
+          {
+            "case_id": "UI-003",
+            "page": "/register",
+            "name": "注册流程-正常注册"
+          }
+        ]
+      }
+    ],
+    "perf_scenarios": [
+      {
+        "total_scenarios": 8,
+        "scenarios": [
+          {
+            "name": "登录接口-基准负载",
+            "threads": 50,
+            "duration": 300
+          },
+          {
+            "name": "登录接口-峰值负载",
+            "threads": 200,
+            "duration": 120
+          },
+          {
+            "name": "订单接口-基准负载",
+            "threads": 30,
+            "duration": 300
+          },
+          {
+            "name": "混合场景-真实比例",
+            "threads": 100,
+            "duration": 600
+          }
+        ]
+      }
+    ],
+    "security_checks": [],
+    "connectivity": {
+      "status": "reachable",
+      "endpoints_checked": 15,
+      "reachable_count": 15,
+      "unreachable_count": 0,
+      "avg_latency_ms": 45
+    },
+    "auth_pool": {
+      "auth_type": "bearer",
+      "tokens_count": 3,
+      "roles": [
+        "admin",
+        "user",
+        "guest"
+      ],
+      "expires_in": 3600
+    },
+    "ui_results": {
+      "total_cases": 45,
+      "passed": 41,
+      "failed": 3,
+      "skipped": 1,
+      "pass_rate": 0.911,
+      "duration_seconds": 120.5,
+      "healed_locators": 2,
+      "failures": [
+        {
+          "case_id": "UI-015",
+          "error": "元素未找到: #profile-menu",
+          "severity": "P2"
+        },
+        {
+          "case_id": "UI-028",
+          "error": "超时: 页面加载超过30s",
+          "severity": "P1"
+        },
+        {
+          "case_id": "UI-042",
+          "error": "断言失败: 期望状态码200，实际404",
+          "severity": "P0"
+        }
+      ]
+    },
+    "api_results": {
+      "total_cases": 120,
+      "passed": 112,
+      "failed": 5,
+      "skipped": 3,
+      "pass_rate": 0.933,
+      "duration_seconds": 85.2,
+      "crud_chain_results": {
+        "users_crud": {
+          "status": "completed",
+          "steps_passed": 4
+        },
+        "orders_crud": {
+          "status": "completed",
+          "steps_passed": 3
+        }
+      },
+      "failures": [
+        {
+          "case_id": "API-045",
+          "path": "/api/orders",
+          "error": "500 Internal Server Error"
+        },
+        {
+          "case_id": "API-078",
+          "path": "/api/payments",
+          "error": "连接超时"
+        }
+      ]
+    },
+    "perf_results": {
+      "scenarios_executed": 4,
+      "total_samples": 15000,
+      "duration_seconds": 900,
+      "summary": {
+        "login_baseline": {
+          "avg_rt": 120,
+          "p95": 350,
+          "error_rate": 0.002,
+          "throughput": 45.2
+        },
+        "login_peak": {
+          "avg_rt": 380,
+          "p95": 1200,
+          "error_rate": 0.015,
+          "throughput": 165.8
+        },
+        "order_baseline": {
+          "avg_rt": 200,
+          "p95": 550,
+          "error_rate": 0.005,
+          "throughput": 28.5
+        },
+        "mixed_realistic": {
+          "avg_rt": 180,
+          "p95": 480,
+          "error_rate": 0.008,
+          "throughput": 85.3
+        }
+      }
+    },
+    "stability_results": {
+      "warmup_detected": true,
+      "warmup_samples": 1200,
+      "steady_state_samples": 13800,
+      "cv_results": {
+        "login_baseline": {
+          "cv": 0.12,
+          "stable": true
+        },
+        "login_peak": {
+          "cv": 0.35,
+          "stable": false
+        },
+        "order_baseline": {
+          "cv": 0.18,
+          "stable": true
+        },
+        "mixed_realistic": {
+          "cv": 0.15,
+          "stable": true
+        }
+      },
+      "unstable_scenarios": [
+        "login_peak"
+      ]
+    },
+    "bottleneck_results": {
+      "correlation_matrix": {
+        "avg_rt_vs_error_rate": 0.82,
+        "avg_rt_vs_throughput": -0.75,
+        "threads_vs_avg_rt": 0.91
+      },
+      "bottlenecks": [
+        {
+          "scenario": "login_peak",
+          "metric": "avg_rt",
+          "correlated_with": "threads",
+          "partial_r": 0.88,
+          "vif": 2.3,
+          "is_spurious": false,
+          "conclusion": "线程数是平均响应时间的主要影响因素"
+        }
+      ],
+      "spurious_correlations": []
+    },
+    "zap_results": {
+      "scan_status": "completed",
+      "total_alerts": 25,
+      "high": 3,
+      "medium": 8,
+      "low": 14,
+      "info": 0,
+      "scan_duration_seconds": 300,
+      "top_alerts": [
+        {
+          "alert": "Cross Site Scripting (Reflected)",
+          "risk": "high",
+          "url": "/api/search"
+        },
+        {
+          "alert": "SQL Injection",
+          "risk": "high",
+          "url": "/api/users"
+        },
+        {
+          "alert": "Path Traversal",
+          "risk": "high",
+          "url": "/api/files"
+        }
+      ]
+    },
+    "business_vulns": [
+      {
+        "total_vulnerabilities": 6,
+        "vulnerabilities": [
+          {
+            "type": "idor",
+            "name": "IDOR越权-订单查询",
+            "severity": "high",
+            "endpoint": "/api/orders/{id}"
+          },
+          {
+            "type": "price_tampering",
+            "name": "价格篡改-下单接口",
+            "severity": "high",
+            "endpoint": "/api/orders"
+          },
+          {
+            "type": "id_enumeration",
+            "name": "ID枚举-用户查询",
+            "severity": "medium",
+            "endpoint": "/api/users/{id}"
+          },
+          {
+            "type": "captcha_bypass",
+            "name": "验证码绕过-登录",
+            "severity": "medium",
+            "endpoint": "/api/auth/login"
+          },
+          {
+            "type": "rate_limit",
+            "name": "限流缺失-注册接口",
+            "severity": "low",
+            "endpoint": "/api/auth/register"
+          },
+          {
+            "type": "sensitive_data",
+            "name": "敏感数据暴露-用户信息",
+            "severity": "medium",
+            "endpoint": "/api/users"
+          }
+        ]
+      }
+    ],
+    "filtered_alerts": [
+      {
+        "original_count": 25,
+        "filtered_count": 18,
+        "removed_count": 7,
+        "filter_levels": {
+          "L1_rule_based": 3,
+          "L2_replay_verified": 2,
+          "L3_confidence_scored": 2
+        },
+        "remaining_alerts": [
+          {
+            "alert": "Cross Site Scripting",
+            "confidence": 0.92
+          },
+          {
+            "alert": "SQL Injection",
+            "confidence": 0.95
+          },
+          {
+            "alert": "IDOR越权",
+            "confidence": 0.88
+          }
+        ]
+      }
+    ],
+    "attack_chains": [
+      {
+        "total_chains": 3,
+        "chains": [
+          {
+            "name": "未授权数据窃取链",
+            "steps": [
+              "ID枚举→IDOR越权→敏感数据暴露"
+            ],
+            "feasibility": 0.85,
+            "impact": "high"
+          },
+          {
+            "name": "XSS→会话劫持链",
+            "steps": [
+              "XSS注入→Cookie窃取→会话劫持"
+            ],
+            "feasibility": 0.72,
+            "impact": "high"
+          },
+          {
+            "name": "限流缺失→暴力破解链",
+            "steps": [
+              "限流缺失→验证码绕过→暴力破解"
+            ],
+            "feasibility": 0.65,
+            "impact": "medium"
+          }
+        ]
+      }
+    ],
+    "aggregated_result": {
+      "domains": {
+        "functional": {
+          "pass_rate": 0.911,
+          "total": 45,
+          "passed": 41
+        },
+        "api": {
+          "pass_rate": 0.933,
+          "total": 120,
+          "passed": 112
+        },
+        "performance": {
+          "pass_rate": 0.75,
+          "total": 4,
+          "passed": 3
+        },
+        "security": {
+          "high_vulns": 5,
+          "medium_vulns": 10,
+          "low_vulns": 14
+        }
+      },
+      "overall_pass_rate": 0.922
+    },
+    "quality_score": {
+      "total_score": 78.5,
+      "dimensions": {
+        "functional": {
+          "score": 91.1,
+          "weight": 0.55
+        },
+        "api": {
+          "score": 93.3,
+          "weight": 0.25
+        },
+        "performance": {
+          "score": 75.0,
+          "weight": 0.1
+        },
+        "security": {
+          "score": 45.0,
+          "weight": 0.1
+        }
+      },
+      "grade": "B+",
+      "trend": "stable"
+    },
+    "risk_assessment": {
+      "risk_level": "medium",
+      "risk_score": 4.5,
+      "risk_matrix": {
+        "high_probability_high_impact": 2,
+        "high_probability_low_impact": 1,
+        "low_probability_high_impact": 3,
+        "low_probability_low_impact": 5
+      },
+      "top_risks": [
+        {
+          "risk": "安全漏洞未修复",
+          "probability": 0.7,
+          "impact": 4,
+          "mitigation": "修复高危漏洞后重新测试"
+        },
+        {
+          "risk": "性能峰值不达标",
+          "probability": 0.5,
+          "impact": 3,
+          "mitigation": "优化关键路径或调整SLA"
+        }
+      ]
+    },
+    "release_decision": {
+      "decision": "conditional_release",
+      "confidence": 0.82,
+      "conditions": [
+        "修复3个高危安全漏洞",
+        "性能峰值场景优化至P95<1s"
+      ],
+      "risk_tolerance": "moderate",
+      "audit_trail": [
+        "R1: 通过",
+        "R2: 通过",
+        "R3: 通过",
+        "R4: 条件通过",
+        "R5: 通过"
+      ]
+    },
+    "report_files": {},
+    "config_path": "projects\\stablewatch_config.yaml",
+    "mock_mode": true,
+    "run_dir": "C:\\Users\\Yoga X1\\WorkBuddy\\20260325134215\\ai_test_framework\\output\\run_20260430_145840"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "thought": "执行 s1_parse_config（步骤 1/28）",
+      "action": "s1_parse_config",
+      "observation": "[OK] [OK] [s1_parse_config] mock 数据生成完成\n{\n  \"project_name\": \"测试项目\",\n  \"base_url\": \"https://api.example.com\",\n  \"project_type\": \"internal\",\n  \"tech_stack\": [\n    \"Python\",\n    \"Vue3\",\n    \"PostgreSQL\"\n  ],\n  \"api_doc_url\": \"https://api.example.com/docs\",\n  \"api_doc_type\": \"openapi\"\n}"
+    },
+    {
+      "step": 2,
+      "thought": "执行 s1_classify_project（步骤 2/28）",
+      "action": "s1_classify_project",
+      "observation": "[OK] [OK] [s1_classify_project] mock 数据生成完成\n{\n  \"project_type\": \"internal\",\n  \"confidence\": 0.78,\n  \"suggested_weights\": {\n    \"functional\": 0.55,\n    \"api\": 0.25,\n    \"performance\": 0.1,\n    \"security\": 0.1\n  }\n}"
+    },
+    {
+      "step": 3,
+      "thought": "执行 s1_configure_weights（步骤 3/28）",
+      "action": "s1_configure_weights",
+      "observation": "[OK] [OK] [s1_configure_weights] mock 数据生成完成\n{\n  \"project_type\": \"internal\",\n  \"weights\": {\n    \"functional\": 0.55,\n    \"api\": 0.25,\n    \"performance\": 0.1,\n    \"security\": 0.1\n  }\n}"
+    },
+    {
+      "step": 4,
+      "thought": "执行 s2_generate_strategy（步骤 4/28）",
+      "action": "s2_generate_strategy",
+      "observation": "[OK] [OK] [s2_generate_strategy] mock 数据生成完成\n{\n  \"strategy_type\": \"risk_based\",\n  \"test_domains\": [\n    \"functional\",\n    \"api\",\n    \"performance\",\n    \"security\"\n  ],\n  \"estimated_cases\": {\n    \"functional\": 45,\n    \"api\": 120,\n    \"performance\": 8,\n    \"security\": 15\n  },\n  \"priority_order\": [\n   "
+    },
+    {
+      "step": 5,
+      "thought": "执行 s2_trim_scope（步骤 5/28）",
+      "action": "s2_trim_scope",
+      "observation": "[OK] [OK] [s2_trim_scope] mock 数据生成完成\n{\n  \"included_domains\": [\n    \"functional\",\n    \"api\",\n    \"performance\",\n    \"security\"\n  ],\n  \"excluded_domains\": [],\n  \"total_cases\": 188,\n  \"estimated_hours\": 4.5\n}"
+    },
+    {
+      "step": 6,
+      "thought": "执行 s3_generate_api_cases（步骤 6/28）",
+      "action": "s3_generate_api_cases",
+      "observation": "[OK] [OK] [s3_generate_api_cases] mock 数据生成完成\n{\n  \"total_cases\": 120,\n  \"crud_chains\": 8,\n  \"standalone_cases\": 45,\n  \"negative_cases\": 35,\n  \"boundary_cases\": 32,\n  \"cases_preview\": [\n    {\n      \"case_id\": \"API-001\",\n      \"method\": \"POST\",\n      \"path\": \"/api/users\",\n      \"name\": \"创建用户-正常\"\n    }"
+    },
+    {
+      "step": 7,
+      "thought": "执行 s3_generate_ui_cases（步骤 7/28）",
+      "action": "s3_generate_ui_cases",
+      "observation": "[OK] [OK] [s3_generate_ui_cases] mock 数据生成完成\n{\n  \"total_cases\": 45,\n  \"page_coverage\": 6,\n  \"cases_preview\": [\n    {\n      \"case_id\": \"UI-001\",\n      \"page\": \"/login\",\n      \"name\": \"登录流程-正常登录\"\n    },\n    {\n      \"case_id\": \"UI-002\",\n      \"page\": \"/login\",\n      \"name\": \"登录流程-错误密码\"\n    },\n    {\n   "
+    },
+    {
+      "step": 8,
+      "thought": "执行 s3_generate_perf_cases（步骤 8/28）",
+      "action": "s3_generate_perf_cases",
+      "observation": "[OK] [OK] [s3_generate_perf_cases] mock 数据生成完成\n{\n  \"total_scenarios\": 8,\n  \"scenarios\": [\n    {\n      \"name\": \"登录接口-基准负载\",\n      \"threads\": 50,\n      \"duration\": 300\n    },\n    {\n      \"name\": \"登录接口-峰值负载\",\n      \"threads\": 200,\n      \"duration\": 120\n    },\n    {\n      \"name\": \"订单接口-基准负载\",\n      \"thr"
+    },
+    {
+      "step": 9,
+      "thought": "执行 s4_check_connectivity（步骤 9/28）",
+      "action": "s4_check_connectivity",
+      "observation": "[OK] [OK] [s4_check_connectivity] mock 数据生成完成\n{\n  \"status\": \"reachable\",\n  \"endpoints_checked\": 15,\n  \"reachable_count\": 15,\n  \"unreachable_count\": 0,\n  \"avg_latency_ms\": 45\n}"
+    },
+    {
+      "step": 10,
+      "thought": "执行 s4_prebuild_auth（步骤 10/28）",
+      "action": "s4_prebuild_auth",
+      "observation": "[OK] [OK] [s4_prebuild_auth] mock 数据生成完成\n{\n  \"auth_type\": \"bearer\",\n  \"tokens_count\": 3,\n  \"roles\": [\n    \"admin\",\n    \"user\",\n    \"guest\"\n  ],\n  \"expires_in\": 3600\n}"
+    },
+    {
+      "step": 11,
+      "thought": "执行 s5_execute_ui_tests（步骤 11/28）",
+      "action": "s5_execute_ui_tests",
+      "observation": "[OK] [OK] [s5_execute_ui_tests] mock 数据生成完成\n{\n  \"total_cases\": 45,\n  \"passed\": 41,\n  \"failed\": 3,\n  \"skipped\": 1,\n  \"pass_rate\": 0.911,\n  \"duration_seconds\": 120.5,\n  \"healed_locators\": 2,\n  \"failures\": [\n    {\n      \"case_id\": \"UI-015\",\n      \"error\": \"元素未找到: #profile-menu\",\n      \"severity\": \"P2\"\n"
+    },
+    {
+      "step": 12,
+      "thought": "执行 s6_execute_api_tests（步骤 12/28）",
+      "action": "s6_execute_api_tests",
+      "observation": "[OK] [OK] [s6_execute_api_tests] mock 数据生成完成\n{\n  \"total_cases\": 120,\n  \"passed\": 112,\n  \"failed\": 5,\n  \"skipped\": 3,\n  \"pass_rate\": 0.933,\n  \"duration_seconds\": 85.2,\n  \"crud_chain_results\": {\n    \"users_crud\": {\n      \"status\": \"completed\",\n      \"steps_passed\": 4\n    },\n    \"orders_crud\": {\n      "
+    },
+    {
+      "step": 13,
+      "thought": "执行 s7_run_performance（步骤 13/28）",
+      "action": "s7_run_performance",
+      "observation": "[OK] [OK] [s7_run_performance] mock 数据生成完成\n{\n  \"scenarios_executed\": 4,\n  \"total_samples\": 15000,\n  \"duration_seconds\": 900,\n  \"summary\": {\n    \"login_baseline\": {\n      \"avg_rt\": 120,\n      \"p95\": 350,\n      \"error_rate\": 0.002,\n      \"throughput\": 45.2\n    },\n    \"login_peak\": {\n      \"avg_rt\": 38"
+    },
+    {
+      "step": 14,
+      "thought": "执行 s7_analyze_stability（步骤 14/28）",
+      "action": "s7_analyze_stability",
+      "observation": "[OK] [OK] [s7_analyze_stability] mock 数据生成完成\n{\n  \"warmup_detected\": true,\n  \"warmup_samples\": 1200,\n  \"steady_state_samples\": 13800,\n  \"cv_results\": {\n    \"login_baseline\": {\n      \"cv\": 0.12,\n      \"stable\": true\n    },\n    \"login_peak\": {\n      \"cv\": 0.35,\n      \"stable\": false\n    },\n    \"order_b"
+    },
+    {
+      "step": 15,
+      "thought": "执行 s7_analyze_bottleneck（步骤 15/28）",
+      "action": "s7_analyze_bottleneck",
+      "observation": "[OK] [OK] [s7_analyze_bottleneck] mock 数据生成完成\n{\n  \"correlation_matrix\": {\n    \"avg_rt_vs_error_rate\": 0.82,\n    \"avg_rt_vs_throughput\": -0.75,\n    \"threads_vs_avg_rt\": 0.91\n  },\n  \"bottlenecks\": [\n    {\n      \"scenario\": \"login_peak\",\n      \"metric\": \"avg_rt\",\n      \"correlated_with\": \"threads\",\n   "
+    },
+    {
+      "step": 16,
+      "thought": "执行 s8_run_security_scan（步骤 16/28）",
+      "action": "s8_run_security_scan",
+      "observation": "[OK] [OK] [s8_run_security_scan] mock 数据生成完成\n{\n  \"scan_status\": \"completed\",\n  \"total_alerts\": 25,\n  \"high\": 3,\n  \"medium\": 8,\n  \"low\": 14,\n  \"info\": 0,\n  \"scan_duration_seconds\": 300,\n  \"top_alerts\": [\n    {\n      \"alert\": \"Cross Site Scripting (Reflected)\",\n      \"risk\": \"high\",\n      \"url\": \"/api"
+    },
+    {
+      "step": 17,
+      "thought": "执行 s8_detect_business_vulns（步骤 17/28）",
+      "action": "s8_detect_business_vulns",
+      "observation": "[OK] [OK] [s8_detect_business_vulns] mock 数据生成完成\n{\n  \"total_vulnerabilities\": 6,\n  \"vulnerabilities\": [\n    {\n      \"type\": \"idor\",\n      \"name\": \"IDOR越权-订单查询\",\n      \"severity\": \"high\",\n      \"endpoint\": \"/api/orders/{id}\"\n    },\n    {\n      \"type\": \"price_tampering\",\n      \"name\": \"价格篡改-下单接口\",\n   "
+    },
+    {
+      "step": 18,
+      "thought": "执行 s8_filter_false_positives（步骤 18/28）",
+      "action": "s8_filter_false_positives",
+      "observation": "[OK] [OK] [s8_filter_false_positives] mock 数据生成完成\n{\n  \"original_count\": 25,\n  \"filtered_count\": 18,\n  \"removed_count\": 7,\n  \"filter_levels\": {\n    \"L1_rule_based\": 3,\n    \"L2_replay_verified\": 2,\n    \"L3_confidence_scored\": 2\n  },\n  \"remaining_alerts\": [\n    {\n      \"alert\": \"Cross Site Scripting\",\n"
+    },
+    {
+      "step": 19,
+      "thought": "执行 s8_build_attack_chains（步骤 19/28）",
+      "action": "s8_build_attack_chains",
+      "observation": "[OK] [OK] [s8_build_attack_chains] mock 数据生成完成\n{\n  \"total_chains\": 3,\n  \"chains\": [\n    {\n      \"name\": \"未授权数据窃取链\",\n      \"steps\": [\n        \"ID枚举→IDOR越权→敏感数据暴露\"\n      ],\n      \"feasibility\": 0.85,\n      \"impact\": \"high\"\n    },\n    {\n      \"name\": \"XSS→会话劫持链\",\n      \"steps\": [\n        \"XSS注入→Cookie窃"
+    },
+    {
+      "step": 20,
+      "thought": "执行 s9_aggregate_results（步骤 20/28）",
+      "action": "s9_aggregate_results",
+      "observation": "[OK] [OK] [s9_aggregate_results] mock 数据生成完成\n{\n  \"domains\": {\n    \"functional\": {\n      \"pass_rate\": 0.911,\n      \"total\": 45,\n      \"passed\": 41\n    },\n    \"api\": {\n      \"pass_rate\": 0.933,\n      \"total\": 120,\n      \"passed\": 112\n    },\n    \"performance\": {\n      \"pass_rate\": 0.75,\n      \"total\": "
+    },
+    {
+      "step": 21,
+      "thought": "执行 s9_evaluate_quality（步骤 21/28）",
+      "action": "s9_evaluate_quality",
+      "observation": "[OK] [OK] [s9_evaluate_quality] mock 数据生成完成\n{\n  \"total_score\": 78.5,\n  \"dimensions\": {\n    \"functional\": {\n      \"score\": 91.1,\n      \"weight\": 0.55\n    },\n    \"api\": {\n      \"score\": 93.3,\n      \"weight\": 0.25\n    },\n    \"performance\": {\n      \"score\": 75.0,\n      \"weight\": 0.1\n    },\n    \"security"
+    },
+    {
+      "step": 22,
+      "thought": "执行 s9_assess_risk（步骤 22/28）",
+      "action": "s9_assess_risk",
+      "observation": "[OK] [OK] [s9_assess_risk] mock 数据生成完成\n{\n  \"risk_level\": \"medium\",\n  \"risk_score\": 4.5,\n  \"risk_matrix\": {\n    \"high_probability_high_impact\": 2,\n    \"high_probability_low_impact\": 1,\n    \"low_probability_high_impact\": 3,\n    \"low_probability_low_impact\": 5\n  },\n  \"top_risks\": [\n    {\n      \"risk\": "
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,20 @@
+{
+  "strategy_type": "risk_based",
+  "test_domains": [
+    "functional",
+    "api",
+    "performance",
+    "security"
+  ],
+  "estimated_cases": {
+    "functional": 45,
+    "api": 120,
+    "performance": 8,
+    "security": 15
+  },
+  "priority_order": [
+    "P0",
+    "P1",
+    "P2"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "project_type": "internal",
+  "confidence": 0.78,
+  "suggested_weights": {
+    "functional": 0.55,
+    "api": 0.25,
+    "performance": 0.1,
+    "security": 0.1
+  }
+}

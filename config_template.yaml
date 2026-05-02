@@ -1,0 +1,97 @@
+# AI 全链路软件测试自动化系统 - 项目配置模板
+# ================================================
+# 使用说明：复制此模板，按实际项目修改配置值
+
+# 项目基本信息
+project_name: "示例项目"
+project_type: "internal"  # internal / external / saas / financial
+version: "1.0.0"
+
+# 目标系统
+target:
+  base_url: "http://localhost:8080"
+  api_doc_url: "http://localhost:8080/v3/api-docs"
+  api_doc_type: "openapi"  # openapi / swagger / apifox
+  # ssh_host: "192.168.1.100"
+  # ssh_port: 22
+
+# 技术栈
+tech_stack:
+  frontend: "vue3"
+  backend: "springboot"
+  database: "mysql"
+  api_style: "rest"  # rest / graphql / grpc
+
+# 测试工具
+tools:
+  ui_tool: "playwright"
+  api_tool: "httpx"
+  perf_tool: "jmeter"
+  security_tool: "zap"
+  jmeter_path: "D:\\jmeter\\jmeter\\bin"
+  # zap_path: "C:\\Program Files\\OWASP\\ZAP"
+
+# 认证配置
+auth:
+  method: "token"  # token / oauth2 / basic / cookie
+  login_url: "/api/auth/login"
+  username: "admin"
+  password: "admin123"
+  token_path: "$.data.token"
+  roles:
+    - role: "admin"
+      username: "admin"
+      password: "admin123"
+    # - role: "user"
+    #   username: "testuser"
+    #   password: "test123"
+
+# 评估权重（可选，不填则按项目类型自动设置）
+# internal:   功能55% + 接口25% + 性能10% + 安全10%
+# external:   功能30% + 接口20% + 性能25% + 安全25%
+# saas:       功能25% + 接口15% + 性能30% + 安全30%
+# financial:  功能25% + 接口15% + 性能20% + 安全40%
+# evaluation_weights:
+#   functional: 0.55
+#   api: 0.25
+#   performance: 0.10
+#   security: 0.10
+
+# 手动需求（可选，也可从API文档自动提取）
+# manual_requirements:
+#   - req_id: "REQ-M-001"
+#     title: "用户登录"
+#     priority: "P0"
+#     category: "functional"
+#     acceptance_criteria:
+#       - "使用正确账号密码可成功登录"
+#       - "错误密码提示登录失败"
+#     related_apis: ["/api/auth/login"]
+#     related_pages: ["/login"]
+
+# ===== v2.0 Agent 配置（可选） =====
+# 使用 --mode agent 或 --mode interactive 时生效
+agent:
+  # LLM 配置
+  llm:
+    provider: "deepseek"  # openai / deepseek / qwen / ollama
+    model: "deepseek-chat"  # 模型名
+    api_key: ""  # API Key，建议用环境变量 OPENAI_API_KEY
+    base_url: ""  # 自定义 API 地址（兼容 OpenAI 格式）
+  
+  # Agent 行为配置
+  max_steps: 40  # 最大执行步数
+  max_tokens_budget: 200000  # Token 预算
+  retry_on_error: 2  # 工具调用失败重试次数
+  
+  # 高级特性
+  enable_planner: true  # 启用规划器（推荐开启）
+  enable_memory: true  # 启用记忆系统（推荐开启）
+  plan_first: true  # 先规划再执行（推荐开启）
+  
+  # 长期记忆存储路径（留空则使用临时目录）
+  # long_term_path: "./agent_memory"
+  
+  # 输出配置
+  verbose: true  # 打印执行过程
+  output_dir: "./output"  # 报告输出目录

@@ -1,0 +1,10 @@
+{
+  "overall_score": 23.33,
+  "grade": "F",
+  "dimensions": {
+    "functional": 0.0,
+    "api": 93.33,
+    "performance": 0.0,
+    "security": 0.0
+  }
+}

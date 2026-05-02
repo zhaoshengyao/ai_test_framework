@@ -1,0 +1,315 @@
+{
+  "meta": {
+    "checkpoint_id": "checkpoint_002",
+    "task": "Full-chain automated testing, config: projects\\stablewatch_config.yaml",
+    "completed_stages": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "current_stage": "S6",
+    "step_count": 11,
+    "total_tokens": 960,
+    "timestamp": "2026-04-30T15:26:25.419722",
+    "duration_seconds": 0.1,
+    "mock_mode": true,
+    "config_path": "projects\\stablewatch_config.yaml"
+  },
+  "working_data": {
+    "project_config": {
+      "project_name": "测试项目",
+      "base_url": "https://api.example.com",
+      "project_type": "internal",
+      "tech_stack": [
+        "Python",
+        "Vue3",
+        "PostgreSQL"
+      ],
+      "api_doc_url": "https://api.example.com/docs",
+      "api_doc_type": "openapi"
+    },
+    "requirements": [],
+    "weight_config": {
+      "project_type": "internal",
+      "weights": {
+        "functional": 0.55,
+        "api": 0.25,
+        "performance": 0.1,
+        "security": 0.1
+      }
+    },
+    "classification": {
+      "project_type": "internal",
+      "confidence": 0.78,
+      "suggested_weights": {
+        "functional": 0.55,
+        "api": 0.25,
+        "performance": 0.1,
+        "security": 0.1
+      }
+    },
+    "strategy": {
+      "strategy_type": "risk_based",
+      "test_domains": [
+        "functional",
+        "api",
+        "performance",
+        "security"
+      ],
+      "estimated_cases": {
+        "functional": 45,
+        "api": 120,
+        "performance": 8,
+        "security": 15
+      },
+      "priority_order": [
+        "P0",
+        "P1",
+        "P2"
+      ]
+    },
+    "scope": {
+      "included_domains": [
+        "functional",
+        "api",
+        "performance",
+        "security"
+      ],
+      "excluded_domains": [],
+      "total_cases": 188,
+      "estimated_hours": 4.5
+    },
+    "api_cases": [
+      {
+        "total_cases": 120,
+        "crud_chains": 8,
+        "standalone_cases": 45,
+        "negative_cases": 35,
+        "boundary_cases": 32,
+        "cases_preview": [
+          {
+            "case_id": "API-001",
+            "method": "POST",
+            "path": "/api/users",
+            "name": "创建用户-正常"
+          },
+          {
+            "case_id": "API-002",
+            "method": "GET",
+            "path": "/api/users/{id}",
+            "name": "查询用户-正常"
+          },
+          {
+            "case_id": "API-003",
+            "method": "POST",
+            "path": "/api/users",
+            "name": "创建用户-参数缺失"
+          }
+        ]
+      }
+    ],
+    "ui_cases": [
+      {
+        "total_cases": 45,
+        "page_coverage": 6,
+        "cases_preview": [
+          {
+            "case_id": "UI-001",
+            "page": "/login",
+            "name": "登录流程-正常登录"
+          },
+          {
+            "case_id": "UI-002",
+            "page": "/login",
+            "name": "登录流程-错误密码"
+          },
+          {
+            "case_id": "UI-003",
+            "page": "/register",
+            "name": "注册流程-正常注册"
+          }
+        ]
+      }
+    ],
+    "perf_scenarios": [
+      {
+        "total_scenarios": 8,
+        "scenarios": [
+          {
+            "name": "登录接口-基准负载",
+            "threads": 50,
+            "duration": 300
+          },
+          {
+            "name": "登录接口-峰值负载",
+            "threads": 200,
+            "duration": 120
+          },
+          {
+            "name": "订单接口-基准负载",
+            "threads": 30,
+            "duration": 300
+          },
+          {
+            "name": "混合场景-真实比例",
+            "threads": 100,
+            "duration": 600
+          }
+        ]
+      }
+    ],
+    "security_checks": [],
+    "connectivity": {
+      "status": "reachable",
+      "endpoints_checked": 15,
+      "reachable_count": 15,
+      "unreachable_count": 0,
+      "avg_latency_ms": 45
+    },
+    "auth_pool": {
+      "auth_type": "bearer",
+      "tokens_count": 3,
+      "roles": [
+        "admin",
+        "user",
+        "guest"
+      ],
+      "expires_in": 3600
+    },
+    "ui_results": {
+      "total_cases": 45,
+      "passed": 41,
+      "failed": 3,
+      "skipped": 1,
+      "pass_rate": 0.911,
+      "duration_seconds": 120.5,
+      "healed_locators": 2,
+      "failures": [
+        {
+          "case_id": "UI-015",
+          "error": "元素未找到: #profile-menu",
+          "severity": "P2"
+        },
+        {
+          "case_id": "UI-028",
+          "error": "超时: 页面加载超过30s",
+          "severity": "P1"
+        },
+        {
+          "case_id": "UI-042",
+          "error": "断言失败: 期望状态码200，实际404",
+          "severity": "P0"
+        }
+      ]
+    },
+    "api_results": {
+      "total_cases": 120,
+      "passed": 112,
+      "failed": 5,
+      "skipped": 3,
+      "pass_rate": 0.933,
+      "duration_seconds": 85.2,
+      "crud_chain_results": {
+        "users_crud": {
+          "status": "completed",
+          "steps_passed": 4
+        },
+        "orders_crud": {
+          "status": "completed",
+          "steps_passed": 3
+        }
+      },
+      "failures": [
+        {
+          "case_id": "API-045",
+          "path": "/api/orders",
+          "error": "500 Internal Server Error"
+        },
+        {
+          "case_id": "API-078",
+          "path": "/api/payments",
+          "error": "连接超时"
+        }
+      ]
+    },
+    "business_vulns": [],
+    "filtered_alerts": [],
+    "attack_chains": [],
+    "report_files": {},
+    "config_path": "projects\\stablewatch_config.yaml",
+    "mock_mode": true,
+    "run_dir": "C:\\Users\\Yoga X1\\WorkBuddy\\20260325134215\\ai_test_framework\\output\\run_20260430_152625"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "thought": "执行 s1_parse_config（步骤 1/28）",
+      "action": "s1_parse_config",
+      "observation": "[OK] [OK] [s1_parse_config] mock 数据生成完成\n{\n  \"project_name\": \"测试项目\",\n  \"base_url\": \"https://api.example.com\",\n  \"project_type\": \"internal\",\n  \"tech_stack\": [\n    \"Python\",\n    \"Vue3\",\n    \"PostgreSQL\"\n  ],\n  \"api_doc_url\": \"https://api.example.com/docs\",\n  \"api_doc_type\": \"openapi\"\n}"
+    },
+    {
+      "step": 2,
+      "thought": "执行 s1_classify_project（步骤 2/28）",
+      "action": "s1_classify_project",
+      "observation": "[OK] [OK] [s1_classify_project] mock 数据生成完成\n{\n  \"project_type\": \"internal\",\n  \"confidence\": 0.78,\n  \"suggested_weights\": {\n    \"functional\": 0.55,\n    \"api\": 0.25,\n    \"performance\": 0.1,\n    \"security\": 0.1\n  }\n}"
+    },
+    {
+      "step": 3,
+      "thought": "执行 s1_configure_weights（步骤 3/28）",
+      "action": "s1_configure_weights",
+      "observation": "[OK] [OK] [s1_configure_weights] mock 数据生成完成\n{\n  \"project_type\": \"internal\",\n  \"weights\": {\n    \"functional\": 0.55,\n    \"api\": 0.25,\n    \"performance\": 0.1,\n    \"security\": 0.1\n  }\n}"
+    },
+    {
+      "step": 4,
+      "thought": "执行 s2_generate_strategy（步骤 4/28）",
+      "action": "s2_generate_strategy",
+      "observation": "[OK] [OK] [s2_generate_strategy] mock 数据生成完成\n{\n  \"strategy_type\": \"risk_based\",\n  \"test_domains\": [\n    \"functional\",\n    \"api\",\n    \"performance\",\n    \"security\"\n  ],\n  \"estimated_cases\": {\n    \"functional\": 45,\n    \"api\": 120,\n    \"performance\": 8,\n    \"security\": 15\n  },\n  \"priority_order\": [\n   "
+    },
+    {
+      "step": 5,
+      "thought": "执行 s2_trim_scope（步骤 5/28）",
+      "action": "s2_trim_scope",
+      "observation": "[OK] [OK] [s2_trim_scope] mock 数据生成完成\n{\n  \"included_domains\": [\n    \"functional\",\n    \"api\",\n    \"performance\",\n    \"security\"\n  ],\n  \"excluded_domains\": [],\n  \"total_cases\": 188,\n  \"estimated_hours\": 4.5\n}"
+    },
+    {
+      "step": 6,
+      "thought": "执行 s3_generate_api_cases（步骤 6/28）",
+      "action": "s3_generate_api_cases",
+      "observation": "[OK] [OK] [s3_generate_api_cases] mock 数据生成完成\n{\n  \"total_cases\": 120,\n  \"crud_chains\": 8,\n  \"standalone_cases\": 45,\n  \"negative_cases\": 35,\n  \"boundary_cases\": 32,\n  \"cases_preview\": [\n    {\n      \"case_id\": \"API-001\",\n      \"method\": \"POST\",\n      \"path\": \"/api/users\",\n      \"name\": \"创建用户-正常\"\n    }"
+    },
+    {
+      "step": 7,
+      "thought": "执行 s3_generate_ui_cases（步骤 7/28）",
+      "action": "s3_generate_ui_cases",
+      "observation": "[OK] [OK] [s3_generate_ui_cases] mock 数据生成完成\n{\n  \"total_cases\": 45,\n  \"page_coverage\": 6,\n  \"cases_preview\": [\n    {\n      \"case_id\": \"UI-001\",\n      \"page\": \"/login\",\n      \"name\": \"登录流程-正常登录\"\n    },\n    {\n      \"case_id\": \"UI-002\",\n      \"page\": \"/login\",\n      \"name\": \"登录流程-错误密码\"\n    },\n    {\n   "
+    },
+    {
+      "step": 8,
+      "thought": "执行 s3_generate_perf_cases（步骤 8/28）",
+      "action": "s3_generate_perf_cases",
+      "observation": "[OK] [OK] [s3_generate_perf_cases] mock 数据生成完成\n{\n  \"total_scenarios\": 8,\n  \"scenarios\": [\n    {\n      \"name\": \"登录接口-基准负载\",\n      \"threads\": 50,\n      \"duration\": 300\n    },\n    {\n      \"name\": \"登录接口-峰值负载\",\n      \"threads\": 200,\n      \"duration\": 120\n    },\n    {\n      \"name\": \"订单接口-基准负载\",\n      \"thr"
+    },
+    {
+      "step": 9,
+      "thought": "执行 s4_check_connectivity（步骤 9/28）",
+      "action": "s4_check_connectivity",
+      "observation": "[OK] [OK] [s4_check_connectivity] mock 数据生成完成\n{\n  \"status\": \"reachable\",\n  \"endpoints_checked\": 15,\n  \"reachable_count\": 15,\n  \"unreachable_count\": 0,\n  \"avg_latency_ms\": 45\n}"
+    },
+    {
+      "step": 10,
+      "thought": "执行 s4_prebuild_auth（步骤 10/28）",
+      "action": "s4_prebuild_auth",
+      "observation": "[OK] [OK] [s4_prebuild_auth] mock 数据生成完成\n{\n  \"auth_type\": \"bearer\",\n  \"tokens_count\": 3,\n  \"roles\": [\n    \"admin\",\n    \"user\",\n    \"guest\"\n  ],\n  \"expires_in\": 3600\n}"
+    },
+    {
+      "step": 11,
+      "thought": "执行 s5_execute_ui_tests（步骤 11/28）",
+      "action": "s5_execute_ui_tests",
+      "observation": "[OK] [OK] [s5_execute_ui_tests] mock 数据生成完成\n{\n  \"total_cases\": 45,\n  \"passed\": 41,\n  \"failed\": 3,\n  \"skipped\": 1,\n  \"pass_rate\": 0.911,\n  \"duration_seconds\": 120.5,\n  \"healed_locators\": 2,\n  \"failures\": [\n    {\n      \"case_id\": \"UI-015\",\n      \"error\": \"元素未找到: #profile-menu\",\n      \"severity\": \"P2\"\n"
+    }
+  ],
+  "errors": []
+}

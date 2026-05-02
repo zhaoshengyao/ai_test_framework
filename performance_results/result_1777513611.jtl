@@ -1,0 +1,221 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1777513623831,292,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,2,2,http://192.168.2.159:8000/api/auth/login/,280,0,161
+1777513624668,78,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,3,3,http://192.168.2.159:8000/api/auth/login/,78,0,3
+1777513625674,26,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,4,4,http://192.168.2.159:8000/api/auth/login/,26,0,1
+1777513625133,700,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,4,4,http://192.168.2.159:8000/api/dashboard/overview/,700,0,0
+1777513625748,905,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,5,5,http://192.168.2.159:8000/api/dashboard/overview/,905,0,0
+1777513626639,22,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,5,5,http://192.168.2.159:8000/api/auth/login/,22,0,1
+1777513626835,17,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,5,5,http://192.168.2.159:8000/api/auth/login/,17,0,0
+1777513626701,669,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,5,5,http://192.168.2.159:8000/api/dashboard/overview/,669,0,0
+1777513627661,16,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,6,6,http://192.168.2.159:8000/api/auth/login/,16,0,0
+1777513627652,45,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,6,6,http://192.168.2.159:8000/api/auth/login/,45,0,1
+1777513628372,27,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,6,6,http://192.168.2.159:8000/api/auth/login/,27,0,0
+1777513627676,804,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,6,6,http://192.168.2.159:8000/api/dashboard/overview/,804,0,0
+1777513627854,809,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,7,7,http://192.168.2.159:8000/api/dashboard/overview/,808,0,0
+1777513628685,182,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,7,7,http://192.168.2.159:8000/api/auth/login/,182,0,2
+1777513629483,18,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,7,7,http://192.168.2.159:8000/api/auth/login/,18,0,0
+1777513629676,14,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,7,7,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513629712,244,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,8,8,http://192.168.2.159:8000/api/auth/login/,244,0,2
+1777513628693,1795,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,8,8,http://192.168.2.159:8000/api/dashboard/overview/,1795,0,0
+1777513628698,1977,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,8,8,http://192.168.2.159:8000/api/dashboard/overview/,1977,0,0
+1777513630826,484,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,9,9,http://192.168.2.159:8000/api/auth/login/,484,0,1
+1777513629402,1996,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,9,9,http://192.168.2.159:8000/api/dashboard/overview/,1996,0,0
+1777513631490,14,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,9,9,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513629869,1698,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,9,9,http://192.168.2.159:8000/api/dashboard/overview/,1698,0,0
+1777513631678,15,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,9,9,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513631932,426,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,426,0,3
+1777513632400,22,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,22,0,0
+1777513630502,2011,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2011,0,0
+1777513632568,14,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513630692,2322,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2322,0,0
+1777513632833,259,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,258,0,1
+1777513630957,2377,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2376,0,0
+1777513633515,40,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,40,0,0
+1777513634016,12,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513634343,13,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513632311,3620,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3620,0,0
+1777513632505,4298,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4298,0,0
+1777513632693,4209,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4209,0,0
+1777513636947,12,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513637807,14,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513637915,64,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,64,0,0
+1777513633442,4639,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4639,0,0
+1777513633372,4850,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4850,0,0
+1777513634095,4234,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4234,0,0
+1777513633598,4734,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4734,0,0
+1777513634563,3864,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3864,0,0
+1777513635040,3909,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3909,0,0
+1777513635372,3702,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3702,0,0
+1777513639090,22,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,22,0,0
+1777513639228,13,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513639339,23,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,22,0,0
+1777513639339,23,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,23,0,0
+1777513639433,12,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513639962,12,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513640087,11,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,11,0,0
+1777513637962,3514,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3514,0,0
+1777513642484,10,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,10,0,0
+1777513638822,5013,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-2,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513638994,5011,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-5,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513640244,4380,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4380,0,0
+1777513640119,4525,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4525,0,0
+1777513640367,4439,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4438,0,0
+1777513640367,4483,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4483,0,0
+1777513644845,67,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,67,0,1
+1777513640446,4476,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4476,0,0
+1777513641114,3980,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3980,0,0
+1777513641014,4198,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4198,0,0
+1777513645014,231,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,231,0,1
+1777513643514,1954,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1953,0,0
+1777513645640,12,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513645656,12,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513645813,11,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,11,0,0
+1777513645861,9,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,9,0,0
+1777513645939,18,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,18,0,0
+1777513646108,19,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,19,0,0
+1777513646215,16,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,16,0,0
+1777513646481,13,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513645924,1570,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1570,0,0
+1777513648500,13,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513646246,3620,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3620,0,0
+1777513650875,108,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,108,0,0
+1777513646653,5014,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-9,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513646739,5006,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-3,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513646827,5012,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-6,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513646873,5013,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-10,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513646967,5014,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-4,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513647142,5011,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-7,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513647236,5010,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-1,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513647502,5010,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-8,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513652681,103,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,103,0,1
+1777513652761,101,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,101,0,1
+1777513652855,186,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,186,0,1
+1777513652899,323,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,323,0,2
+1777513652994,304,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,303,0,2
+1777513653162,205,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,204,0,1
+1777513653254,254,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,254,0,2
+1777513653529,360,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,360,0,1
+1777513649521,5015,GET /api/dashboard/overview/,Non HTTP response code: java.net.SocketTimeoutException,Non HTTP response message: Read timed out,Thread Group 1-2,text,false,,2601,0,10,10,http://192.168.2.159:8000/api/dashboard/overview/,0,0,0
+1777513655548,347,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,347,0,2
+1777513651997,4543,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4543,0,0
+1777513653789,3581,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3581,0,0
+1777513657554,45,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,45,0,0
+1777513654054,3607,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3607,0,0
+1777513653869,4112,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,4112,0,0
+1777513654224,3809,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3809,0,0
+1777513654306,3964,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3964,0,0
+1777513654381,3944,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3944,0,0
+1777513654520,3849,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3849,0,0
+1777513658384,28,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,28,0,0
+1777513654909,3511,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3511,0,0
+1777513658673,22,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,22,0,0
+1777513656897,1907,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1907,0,0
+1777513658983,11,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,11,0,0
+1777513659046,16,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,16,0,0
+1777513659280,19,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,19,0,0
+1777513659341,16,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,16,0,0
+1777513659371,15,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513659436,25,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,25,0,0
+1777513658612,1068,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1068,0,0
+1777513659805,20,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,20,0,0
+1777513660683,38,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,38,0,0
+1777513659419,1416,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1416,0,0
+1777513661838,56,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,56,0,0
+1777513659701,2858,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2858,0,0
+1777513660007,3281,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3281,0,0
+1777513660067,3348,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3347,0,0
+1777513663568,22,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,22,0,0
+1777513660312,3473,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3473,0,0
+1777513660359,3509,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3509,0,0
+1777513660467,3445,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3445,0,0
+1777513660390,3562,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3561,0,0
+1777513660835,3205,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3205,0,0
+1777513661733,2480,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2480,0,0
+1777513664294,12,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513664430,13,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513662909,1646,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1646,0,0
+1777513664790,14,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513664882,15,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513664914,14,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513664961,12,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513665053,15,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513665223,15,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513665565,10,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,10,0,0
+1777513664603,1257,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1257,0,0
+1777513666867,11,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,11,0,0
+1777513665315,2785,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2785,0,0
+1777513665456,3484,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3484,0,0
+1777513669107,60,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,60,0,0
+1777513665816,3442,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3442,0,0
+1777513665909,3531,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3531,0,0
+1777513665940,3608,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3608,0,0
+1777513665984,3597,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3597,0,0
+1777513666248,3349,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3349,0,0
+1777513666078,3694,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3694,0,0
+1777513666588,3232,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,3232,0,0
+1777513669947,13,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513667887,2277,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2277,0,0
+1777513670273,18,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,18,0,0
+1777513670446,15,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513670556,12,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513670595,20,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,20,0,0
+1777513670613,19,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,19,0,0
+1777513670775,10,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,10,0,0
+1777513670822,10,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,10,0,0
+1777513671167,25,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,25,0,0
+1777513670179,1418,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1418,0,0
+1777513670962,1667,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1667,0,0
+1777513672599,38,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,38,0,0
+1777513673639,18,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,18,0,0
+1777513671306,2545,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2545,0,0
+1777513671788,2523,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2523,0,0
+1777513671475,2855,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2855,0,0
+1777513671834,2534,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2534,0,0
+1777513671568,2863,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2862,0,0
+1777513671646,2790,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2790,0,0
+1777513671630,2841,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2841,0,0
+1777513672206,2492,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2492,0,0
+1777513674854,23,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,23,0,0
+1777513673639,1554,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1554,0,0
+1777513675318,13,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513675334,14,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513675379,15,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,15,0,0
+1777513675441,16,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,16,0,0
+1777513675442,28,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,28,0,0
+1777513675488,17,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,17,0,0
+1777513674670,856,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,856,0,0
+1777513675708,12,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513676204,19,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,19,0,0
+1777513676527,71,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,71,0,0
+1777513675879,1342,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1342,0,0
+1777513678228,77,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,77,0,0
+1777513676465,2425,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2425,0,0
+1777513676481,2539,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2539,0,0
+1777513676357,2721,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2721,0,0
+1777513676403,2745,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2745,0,0
+1777513676343,2819,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2819,0,0
+1777513676511,2671,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2671,0,0
+1777513676731,2508,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2508,0,0
+1777513677225,2206,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2206,0,0
+1777513677610,1927,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,1927,0,0
+1777513679897,14,POST /api/auth/login/,404,Not Found,Thread Group 1-8,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513679323,691,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,691,0,0
+1777513680032,13,POST /api/auth/login/,404,Not Found,Thread Group 1-5,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513680080,13,POST /api/auth/login/,404,Not Found,Thread Group 1-7,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513680161,12,POST /api/auth/login/,404,Not Found,Thread Group 1-9,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513680176,13,POST /api/auth/login/,404,Not Found,Thread Group 1-2,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513680192,12,POST /api/auth/login/,404,Not Found,Thread Group 1-1,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513680255,13,POST /api/auth/login/,404,Not Found,Thread Group 1-6,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,13,0,0
+1777513680444,14,POST /api/auth/login/,404,Not Found,Thread Group 1-3,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513680539,12,POST /api/auth/login/,404,Not Found,Thread Group 1-10,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,12,0,0
+1777513681026,14,POST /api/auth/login/,404,Not Found,Thread Group 1-4,text,false,,4090,216,10,10,http://192.168.2.159:8000/api/auth/login/,14,0,0
+1777513680916,2150,GET /api/dashboard/overview/,200,OK,Thread Group 1-8,text,true,,2523,204,10,10,http://192.168.2.159:8000/api/dashboard/overview/,2150,0,0
+1777513681057,2716,GET /api/dashboard/overview/,200,OK,Thread Group 1-5,text,true,,2523,204,9,9,http://192.168.2.159:8000/api/dashboard/overview/,2716,0,0
+1777513681104,2914,GET /api/dashboard/overview/,200,OK,Thread Group 1-7,text,true,,2523,204,8,8,http://192.168.2.159:8000/api/dashboard/overview/,2914,0,0
+1777513681270,2843,GET /api/dashboard/overview/,200,OK,Thread Group 1-6,text,true,,2523,204,7,7,http://192.168.2.159:8000/api/dashboard/overview/,2843,0,0
+1777513681180,2935,GET /api/dashboard/overview/,200,OK,Thread Group 1-9,text,true,,2523,204,6,6,http://192.168.2.159:8000/api/dashboard/overview/,2935,0,0
+1777513681194,2957,GET /api/dashboard/overview/,200,OK,Thread Group 1-2,text,true,,2523,204,5,5,http://192.168.2.159:8000/api/dashboard/overview/,2957,0,0
+1777513681473,2794,GET /api/dashboard/overview/,200,OK,Thread Group 1-3,text,true,,2523,204,4,4,http://192.168.2.159:8000/api/dashboard/overview/,2794,0,0
+1777513681209,3064,GET /api/dashboard/overview/,200,OK,Thread Group 1-1,text,true,,2523,204,3,3,http://192.168.2.159:8000/api/dashboard/overview/,3064,0,0
+1777513681565,2845,GET /api/dashboard/overview/,200,OK,Thread Group 1-10,text,true,,2523,204,2,2,http://192.168.2.159:8000/api/dashboard/overview/,2845,0,0
+1777513682054,2555,GET /api/dashboard/overview/,200,OK,Thread Group 1-4,text,true,,2523,204,1,1,http://192.168.2.159:8000/api/dashboard/overview/,2555,0,0

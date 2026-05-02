@@ -1,0 +1,16 @@
+{
+  "decision": "conditional_release",
+  "confidence": 0.82,
+  "conditions": [
+    "修复3个高危安全漏洞",
+    "性能峰值场景优化至P95<1s"
+  ],
+  "risk_tolerance": "moderate",
+  "audit_trail": [
+    "R1: 通过",
+    "R2: 通过",
+    "R3: 通过",
+    "R4: 条件通过",
+    "R5: 通过"
+  ]
+}

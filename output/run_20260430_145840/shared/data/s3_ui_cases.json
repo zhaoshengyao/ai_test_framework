@@ -1,0 +1,21 @@
+{
+  "total_cases": 45,
+  "page_coverage": 6,
+  "cases_preview": [
+    {
+      "case_id": "UI-001",
+      "page": "/login",
+      "name": "登录流程-正常登录"
+    },
+    {
+      "case_id": "UI-002",
+      "page": "/login",
+      "name": "登录流程-错误密码"
+    },
+    {
+      "case_id": "UI-003",
+      "page": "/register",
+      "name": "注册流程-正常注册"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "project_type": "internal",
+  "weights": "EvaluationWeights(functional=0.55, api=0.25, performance=0.1, security=0.1)"
+}

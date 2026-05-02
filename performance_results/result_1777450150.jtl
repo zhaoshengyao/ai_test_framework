@@ -1,0 +1,617 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1777450160521,948,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,3,3,http://192.168.2.159:8000/api/devices/,326,0,54
+1777450160521,337,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,3,3,http://192.168.2.159:8000/api/devices,326,0,54
+1777450160862,607,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,3,3,http://192.168.2.159:8000/api/devices/,607,0,0
+1777450161378,534,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,3,3,http://192.168.2.159:8000/api/devices/,20,0,1
+1777450161378,20,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,3,3,http://192.168.2.159:8000/api/devices,20,0,1
+1777450161399,513,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,3,3,http://192.168.2.159:8000/api/devices/,513,0,1
+1777450162475,106,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,4,4,http://192.168.2.159:8000/api/devices,101,0,0
+1777450162913,49,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,4,4,http://192.168.2.159:8000/api/devices,48,0,0
+1777450162400,570,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,4,4,http://192.168.2.159:8000/api/devices/,51,0,2
+1777450162400,51,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,4,4,http://192.168.2.159:8000/api/devices,51,0,2
+1777450162452,518,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,4,4,http://192.168.2.159:8000/api/devices/,518,0,1
+1777450163582,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,5,5,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450163381,475,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,5,5,http://192.168.2.159:8000/api/devices/,14,0,1
+1777450163381,14,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,5,5,http://192.168.2.159:8000/api/devices,14,0,1
+1777450163395,461,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,5,5,http://192.168.2.159:8000/api/devices/,461,0,1
+1777450163964,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,5,5,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450163972,42,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,5,5,http://192.168.2.159:8000/api/devices,42,0,0
+1777450164365,444,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,6,6,http://192.168.2.159:8000/api/devices/,15,0,1
+1777450164365,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,6,6,http://192.168.2.159:8000/api/devices,15,0,1
+1777450164380,429,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,6,6,http://192.168.2.159:8000/api/devices/,429,0,2
+1777450164857,57,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,6,6,http://192.168.2.159:8000/api/devices,53,0,0
+1777450165015,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,6,6,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450164586,530,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,6,6,http://192.168.2.159:8000/api/devices/,17,0,0
+1777450164586,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,6,6,http://192.168.2.159:8000/api/devices,17,0,0
+1777450164603,513,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,6,6,http://192.168.2.159:8000/api/devices/,512,0,1
+1777450164966,534,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,7,7,http://192.168.2.159:8000/api/devices/,17,0,1
+1777450164966,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,7,7,http://192.168.2.159:8000/api/devices,17,0,1
+1777450164984,516,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,7,7,http://192.168.2.159:8000/api/devices/,516,0,0
+1777450165366,473,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,7,7,http://192.168.2.159:8000/api/devices/,18,0,1
+1777450165366,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,7,7,http://192.168.2.159:8000/api/devices,18,0,1
+1777450165384,455,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,7,7,http://192.168.2.159:8000/api/devices/,455,0,1
+1777450165810,54,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,7,7,http://192.168.2.159:8000/api/devices,52,0,0
+1777450165915,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,7,7,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450166116,44,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,7,7,http://192.168.2.159:8000/api/devices,42,0,0
+1777450166019,496,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,8,8,http://192.168.2.159:8000/api/devices/,16,0,1
+1777450166019,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,8,8,http://192.168.2.159:8000/api/devices,16,0,1
+1777450166036,479,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,8,8,http://192.168.2.159:8000/api/devices/,479,0,1
+1777450166501,62,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,8,8,http://192.168.2.159:8000/api/devices,61,0,0
+1777450166367,474,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,8,8,http://192.168.2.159:8000/api/devices/,15,0,1
+1777450166367,15,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,8,8,http://192.168.2.159:8000/api/devices,15,0,1
+1777450166382,459,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,8,8,http://192.168.2.159:8000/api/devices/,458,0,1
+1777450166864,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,8,8,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450166840,43,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,8,8,http://192.168.2.159:8000/api/devices,42,0,0
+1777450167162,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,8,8,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450166916,412,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,8,8,http://192.168.2.159:8000/api/devices/,17,0,1
+1777450166916,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,8,8,http://192.168.2.159:8000/api/devices,17,0,1
+1777450166933,395,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,8,8,http://192.168.2.159:8000/api/devices/,395,0,1
+1777450167516,44,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,9,9,http://192.168.2.159:8000/api/devices,43,0,0
+1777450167565,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,9,9,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450167355,408,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,9,9,http://192.168.2.159:8000/api/devices/,10,0,0
+1777450167355,10,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,9,9,http://192.168.2.159:8000/api/devices,10,0,0
+1777450167365,398,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,9,9,http://192.168.2.159:8000/api/devices/,398,0,1
+1777450167883,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,9,9,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450167841,56,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,9,9,http://192.168.2.159:8000/api/devices,55,0,0
+1777450168561,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450167866,1025,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,33,0,1
+1777450167866,33,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,33,0,1
+1777450167900,991,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,991,0,1
+1777450168898,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450168330,578,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,561,0,0
+1777450168763,173,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,167,0,0
+1777450168163,1141,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,22,0,1
+1777450168163,22,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,22,0,1
+1777450168185,1119,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1119,0,2
+1777450168354,1245,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,526,0,2
+1777450168354,526,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,526,0,2
+1777450168880,719,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,719,0,1
+1777450168565,1088,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,377,0,1
+1777450168565,377,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,377,0,1
+1777450168943,710,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,710,0,1
+1777450168884,783,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,65,0,1
+1777450168884,65,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,65,0,1
+1777450168949,718,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,718,0,1
+1777450169924,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450169951,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450169904,109,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,41,0,0
+1777450169389,770,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,53,0,2
+1777450169389,53,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,53,0,2
+1777450169442,717,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,717,0,1
+1777450169565,711,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,84,0,2
+1777450169565,84,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,84,0,2
+1777450169649,627,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,627,0,1
+1777450170308,41,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,38,0,0
+1777450169909,635,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,133,0,1
+1777450169909,133,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,133,0,1
+1777450170042,502,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,502,0,2
+1777450170603,38,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,37,0,0
+1777450170666,52,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,51,0,0
+1777450170682,68,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,61,0,0
+1777450171028,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450171165,47,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,45,0,0
+1777450171286,51,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,50,0,0
+1777450171366,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450170940,543,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,1
+1777450170940,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,1
+1777450170957,526,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,526,0,1
+1777450170967,543,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,27,0,1
+1777450170967,27,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,27,0,1
+1777450170995,515,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,515,0,1
+1777450171550,29,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777450171645,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450171725,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450171755,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450172225,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450172349,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450172038,451,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,11,0,0
+1777450172038,11,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,11,0,0
+1777450172049,440,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,440,0,1
+1777450172488,75,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,66,0,0
+1777450172582,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450172520,74,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,66,0,0
+1777450172381,578,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,25,0,0
+1777450172381,25,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,25,0,0
+1777450172407,552,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,551,0,1
+1777450172659,538,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,18,0,2
+1777450172659,18,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,18,0,2
+1777450172677,520,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,520,0,1
+1777450173503,71,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,62,0,0
+1777450173578,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450173608,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450172748,973,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,176,0,2
+1777450172748,176,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,176,0,2
+1777450172924,797,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,797,0,2
+1777450172799,1013,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,201,0,4
+1777450172799,201,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,201,0,4
+1777450173001,811,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,811,0,1
+1777450173238,769,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,57,0,2
+1777450173238,57,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,57,0,2
+1777450173295,712,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,712,0,1
+1777450173962,191,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,63,0,0
+1777450174209,96,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,56,0,0
+1777450173386,950,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,120,0,1
+1777450173386,120,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,120,0,1
+1777450173506,830,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,829,0,1
+1777450174583,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450173624,1020,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,224,0,1
+1777450173624,224,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,224,0,1
+1777450173848,796,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,796,0,1
+1777450174722,54,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,53,0,0
+1777450174814,61,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,60,0,0
+1777450175017,52,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,49,0,0
+1777450175168,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450174589,619,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,28,0,2
+1777450174589,28,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,28,0,2
+1777450174617,591,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,591,0,1
+1777450174619,657,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,46,0,1
+1777450174619,46,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,46,0,1
+1777450174665,611,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,611,0,2
+1777450175309,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450175339,36,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,36,0,0
+1777450175653,50,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,38,0,0
+1777450175778,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450175884,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450176072,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450175602,550,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,88,0,3
+1777450175602,88,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,88,0,3
+1777450175690,462,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,462,0,1
+1777450176213,107,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,37,0,0
+1777450176276,108,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,45,0,0
+1777450176385,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450176715,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450176200,763,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,169,0,1
+1777450176200,169,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,169,0,1
+1777450176369,594,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,594,0,1
+1777450176358,683,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,98,0,1
+1777450176358,98,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,98,0,1
+1777450176457,584,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,584,0,0
+1777450177166,144,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777450177322,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450177385,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450176841,1125,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,180,0,2
+1777450176841,180,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,180,0,2
+1777450177022,944,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,944,0,1
+1777450177978,118,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,106,0,0
+1777450178055,105,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,102,0,0
+1777450178320,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450176921,1495,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,396,0,1
+1777450176921,396,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,396,0,1
+1777450177318,1098,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1098,0,0
+1777450177174,1440,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,362,0,19
+1777450177174,362,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,362,0,19
+1777450177536,1078,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1078,0,1
+1777450177459,1207,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,196,0,1
+1777450177459,196,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,196,0,1
+1777450177655,1011,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1011,0,1
+1777450177743,1154,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,162,0,9
+1777450177743,162,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,162,0,9
+1777450177905,992,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,992,0,1
+1777450178972,82,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,62,0,0
+1777450179098,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450179177,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450178357,826,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,116,0,3
+1777450178357,116,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,116,0,3
+1777450178473,710,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,709,0,1
+1777450178419,776,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,89,0,1
+1777450178419,89,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,89,0,1
+1777450178509,686,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,686,0,0
+1777450179428,228,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,45,0,0
+1777450179615,210,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,44,0,0
+1777450179334,618,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,21,0,1
+1777450179334,21,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,21,0,1
+1777450179355,597,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,597,0,1
+1777450179679,312,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,52,0,0
+1777450180068,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450179912,495,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,342,0,0
+1777450180663,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450180195,554,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,97,0,0
+1777450180833,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450180195,764,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,100,0,0
+1777450181006,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450181413,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450180961,491,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,55,0,0
+1777450181754,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450180191,1723,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,937,0,2
+1777450180191,937,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,937,0,2
+1777450181128,786,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,785,0,1
+1777450181971,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450180253,2166,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,1030,0,2
+1777450180253,1030,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,1030,0,2
+1777450181283,1136,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1136,0,1
+1777450182455,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450182927,358,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,145,0,0
+1777450183424,193,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,37,0,0
+1777450184296,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450184623,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450181130,3812,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,727,0,1
+1777450181130,727,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,727,0,1
+1777450181858,3084,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,3084,0,1
+1777450181748,4065,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,415,0,3
+1777450181748,415,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,415,0,3
+1777450182163,3650,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,3650,0,1
+1777450181919,4076,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,551,0,1
+1777450181919,551,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,551,0,1
+1777450182470,3525,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,3525,0,1
+1777450185956,168,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,88,0,0
+1777450182083,4142,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,473,0,1
+1777450182083,473,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,473,0,1
+1777450182556,3669,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,3669,0,2
+1777450182854,3529,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,931,0,1
+1777450182854,931,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,931,0,1
+1777450183786,2597,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2597,0,1
+1777450182493,3915,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,794,0,1
+1777450182493,794,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,794,0,1
+1777450183287,3121,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,3121,0,1
+1777450183086,3336,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,831,0,1
+1777450183086,831,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,831,0,1
+1777450183917,2505,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2505,0,1
+1777450183550,2918,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,513,0,1
+1777450183550,513,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,513,0,1
+1777450184063,2405,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2404,0,1
+1777450185310,1340,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,42,0,1
+1777450185310,42,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,42,0,1
+1777450185352,1298,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1297,0,1
+1777450185658,1168,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,187,0,2
+1777450185658,187,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,187,0,2
+1777450185846,980,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,980,0,1
+1777450186826,43,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777450187000,37,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,35,0,0
+1777450187127,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450187237,140,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,38,0,0
+1777450187883,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450187409,484,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,199,0,0
+1777450187425,603,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,183,0,0
+1777450188042,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450187472,702,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,138,0,0
+1777450187394,799,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,221,0,0
+1777450187663,531,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,53,0,0
+1777450187837,363,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,47,0,0
+1777450188390,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450188175,662,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,51,0,1
+1777450188175,51,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,51,0,1
+1777450188226,611,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,610,0,1
+1777450188898,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450189039,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450189176,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450189208,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450189209,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450189209,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450188907,696,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,22,0,2
+1777450188907,22,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,22,0,2
+1777450188929,674,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,674,0,1
+1777450189063,948,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,154,0,1
+1777450189063,154,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,154,0,1
+1777450189218,793,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,793,0,2
+1777450189857,286,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,63,0,0
+1777450189396,760,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,37,0,2
+1777450189396,37,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,37,0,2
+1777450189433,723,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,723,0,4
+1777450190606,178,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,70,0,0
+1777450191143,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450191023,158,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,152,0,0
+1777450191159,115,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,111,0,0
+1777450189978,1370,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,282,0,1
+1777450189978,282,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,282,0,1
+1777450190260,1088,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1088,0,1
+1777450190089,1369,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,184,0,3
+1777450190089,184,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,184,0,3
+1777450190273,1185,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1185,0,1
+1777450190225,1280,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,81,0,1
+1777450190225,81,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,81,0,1
+1777450190307,1198,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1198,0,0
+1777450190227,1331,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,81,0,1
+1777450190227,81,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,81,0,1
+1777450190308,1250,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1250,0,2
+1777450190229,1366,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,133,0,1
+1777450190229,133,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,133,0,1
+1777450190363,1232,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1232,0,0
+1777450190227,1396,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,133,0,1
+1777450190227,133,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,133,0,1
+1777450190360,1263,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1263,0,1
+1777450191798,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450192185,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450192279,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450192360,51,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,51,0,0
+1777450192468,41,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,29,0,0
+1777450192512,93,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,67,0,0
+1777450192155,753,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,16,0,1
+1777450192155,16,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,16,0,1
+1777450192172,736,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,735,0,0
+1777450192679,314,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,123,0,0
+1777450192609,600,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,197,0,0
+1777450192573,702,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,235,0,0
+1777450193416,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450193516,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450193605,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450193916,45,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777450194008,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450194214,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450194289,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450192905,1585,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,466,0,3
+1777450192905,466,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,466,0,3
+1777450193372,1118,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1118,0,1
+1777450193256,1339,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,129,0,0
+1777450193256,129,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,129,0,0
+1777450193385,1210,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1210,0,1
+1777450193304,1523,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,84,0,1
+1777450193304,84,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,84,0,1
+1777450193389,1438,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1438,0,0
+1777450194963,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450194450,1098,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,142,0,1
+1777450194450,142,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,142,0,1
+1777450194592,956,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,956,0,1
+1777450194554,1101,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,101,0,1
+1777450194554,101,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,101,0,1
+1777450194655,1000,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,999,0,1
+1777450194624,1158,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,82,0,1
+1777450194624,82,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,82,0,1
+1777450194707,1075,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1074,0,0
+1777450195504,367,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,156,0,0
+1777450195600,286,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,107,0,0
+1777450195831,58,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,40,0,0
+1777450195032,1073,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,21,0,1
+1777450195032,21,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,21,0,1
+1777450195053,1052,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1052,0,1
+1777450195234,1204,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,32,0,1
+1777450195234,32,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,32,0,1
+1777450195266,1172,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1172,0,1
+1777450195320,1222,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,131,0,19
+1777450195320,131,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,131,0,19
+1777450195451,1091,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1090,0,2
+1777450196548,73,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,59,0,0
+1777450196657,52,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,50,0,0
+1777450196874,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450196889,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450196904,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450196782,141,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,58,0,0
+1777450196051,914,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,137,0,2
+1777450196051,137,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,137,0,2
+1777450196189,776,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,776,0,1
+1777450197107,60,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777450197452,47,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,46,0,0
+1777450197546,46,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,44,0,0
+1777450197621,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450197717,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450197935,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450197966,87,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777450198170,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450198512,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450198605,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450199060,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450197904,1270,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,85,0,2
+1777450197904,85,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,85,0,2
+1777450197989,1185,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1185,0,1
+1777450197920,1474,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,134,0,0
+1777450197920,134,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,134,0,0
+1777450198055,1339,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1339,0,0
+1777450197933,1510,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,134,0,1
+1777450197933,134,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,134,0,1
+1777450198067,1376,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1376,0,1
+1777450198684,1227,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,100,0,1
+1777450198684,100,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,100,0,1
+1777450198784,1127,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1127,0,1
+1777450198771,1158,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,63,0,1
+1777450198771,63,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,63,0,1
+1777450198834,1095,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1095,0,1
+1777450198956,998,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,41,0,1
+1777450198956,41,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,41,0,1
+1777450198998,956,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,956,0,1
+1777450200179,387,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,90,0,0
+1777450199204,1376,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,83,0,1
+1777450199204,83,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,83,0,1
+1777450199287,1293,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1293,0,1
+1777450200397,202,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,52,0,0
+1777450200462,139,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,44,0,0
+1777450199523,1405,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,39,0,1
+1777450199523,39,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,39,0,1
+1777450199562,1366,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1366,0,1
+1777450200957,139,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,108,0,0
+1777450200929,189,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,153,0,0
+1777450200945,178,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,156,0,0
+1777450199618,1571,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,64,0,0
+1777450199618,64,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,64,0,0
+1777450199682,1507,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1507,0,1
+1777450200187,1209,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,434,0,1
+1777450200187,434,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,434,0,1
+1777450200621,775,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,775,0,1
+1777450201578,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450201611,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450201614,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450201602,116,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,46,0,0
+1777450201932,48,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,46,0,0
+1777450202120,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450202120,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450202135,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450202198,97,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,37,0,0
+1777450202401,51,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,47,0,0
+1777450202730,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450202981,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450203310,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450203464,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450202587,1578,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,48,0,1
+1777450202587,48,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,48,0,1
+1777450202635,1530,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1529,0,1
+1777450202621,1583,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,45,0,1
+1777450202621,45,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,45,0,1
+1777450202666,1538,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1538,0,0
+1777450202622,1711,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,55,0,4
+1777450202622,55,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,55,0,4
+1777450202678,1655,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1655,0,0
+1777450203129,1646,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,107,0,0
+1777450203129,107,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,107,0,0
+1777450203236,1539,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1539,0,1
+1777450203129,1735,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,88,0,1
+1777450203129,88,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,88,0,1
+1777450203217,1647,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1647,0,1
+1777450203148,1742,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,138,0,2
+1777450203148,138,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,138,0,2
+1777450203287,1603,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1603,0,1
+1777450205169,143,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,112,0,0
+1777450205215,131,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,114,0,0
+1777450203780,1618,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,150,0,1
+1777450203780,150,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,150,0,1
+1777450203930,1468,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1468,0,1
+1777450205343,100,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,91,0,0
+1777450203996,1665,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,341,0,1
+1777450203996,341,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,341,0,1
+1777450204337,1324,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1324,0,3
+1777450204381,1319,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,285,0,2
+1777450204381,285,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,285,0,2
+1777450204666,1034,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1034,0,1
+1777450204562,1169,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,164,0,2
+1777450204562,164,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,164,0,2
+1777450204727,1004,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1003,0,0
+1777450205793,267,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,41,0,0
+1777450205878,239,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,57,0,0
+1777450205897,238,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,60,0,0
+1777450206317,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450206349,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450206410,46,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,44,0,0
+1777450206457,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450206676,80,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,51,0,0
+1777450206708,70,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,68,0,0
+1777450206741,58,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,57,0,0
+1777450207065,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207128,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207144,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207471,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207763,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207793,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207809,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450207373,991,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,106,0,1
+1777450207373,106,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,106,0,1
+1777450207479,885,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,885,0,1
+1777450207342,1172,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,134,0,30
+1777450207342,134,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,134,0,30
+1777450207477,1037,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1037,0,1
+1777450207494,1075,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,81,0,3
+1777450207494,81,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,81,0,3
+1777450207575,994,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,994,0,1
+1777450209371,76,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,75,0,0
+1777450209525,150,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,140,0,0
+1777450209571,105,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,100,0,0
+1777450208106,2283,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,115,0,0
+1777450208106,115,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,115,0,0
+1777450208221,2168,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2168,0,1
+1777450208165,2280,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,134,0,2
+1777450208165,134,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,134,0,2
+1777450208299,2146,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2146,0,1
+1777450210455,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450208173,2335,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,132,0,1
+1777450208173,132,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,132,0,1
+1777450208305,2203,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,2203,0,1
+1777450208514,2101,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,179,0,1
+1777450208514,179,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,179,0,1
+1777450208693,1922,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1922,0,1
+1777450210686,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450210686,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450208781,1937,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,41,0,2
+1777450208781,41,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,41,0,2
+1777450208823,1895,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1895,0,1
+1777450208814,1912,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,56,0,1
+1777450208814,56,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,56,0,1
+1777450208871,1855,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1855,0,1
+1777450208828,1917,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,103,0,1
+1777450208828,103,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,103,0,1
+1777450208931,1814,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1814,0,1
+1777450211394,75,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777450211455,105,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,85,0,0
+1777450211518,55,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,54,0,0
+1777450211626,51,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,50,0,0
+1777450211719,209,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,171,0,0
+1777450211735,226,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,156,0,0
+1777450211754,251,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,138,0,0
+1777450211473,872,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,21,0,1
+1777450211473,21,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,21,0,1
+1777450211494,851,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,851,0,1
+1777450212493,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450212572,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450212588,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450211692,900,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,86,0,1
+1777450211692,86,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,86,0,1
+1777450211779,813,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,813,0,0
+1777450211693,928,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,105,0,1
+1777450211693,105,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,105,0,1
+1777450211798,823,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,823,0,2
+1777450212678,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450212941,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450212972,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450213020,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450213349,44,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,43,0,0
+1777450213599,172,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,151,0,0
+1777450213629,163,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,145,0,0
+1777450214408,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450213503,1278,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,17,0,1
+1777450213503,17,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,17,0,1
+1777450213521,1260,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1260,0,0
+1777450214782,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450214800,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450213585,1532,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,35,0,1
+1777450213585,35,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,35,0,1
+1777450213621,1496,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1496,0,1
+1777450213603,1570,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,125,0,1
+1777450213603,125,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,125,0,1
+1777450213728,1445,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1445,0,1
+1777450213690,1560,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,111,0,1
+1777450213690,111,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,111,0,1
+1777450213801,1449,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1449,0,2
+1777450214070,1470,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,239,0,1
+1777450214070,239,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,239,0,1
+1777450214309,1231,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1231,0,1
+1777450214086,1496,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,258,0,1
+1777450214086,258,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,258,0,1
+1777450214344,1238,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1237,0,3
+1777450214089,1501,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,318,0,1
+1777450214089,318,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,318,0,1
+1777450214407,1183,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1183,0,1
+1777450215789,61,POST /api/devices,500,Internal Server Error,Thread Group 1-7,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,59,0,0
+1777450216131,106,POST /api/devices,500,Internal Server Error,Thread Group 1-5,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,92,0,0
+1777450216180,155,POST /api/devices,500,Internal Server Error,Thread Group 1-4,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,127,0,0
+1777450216256,97,POST /api/devices,500,Internal Server Error,Thread Group 1-8,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,94,0,0
+1777450215504,961,GET /api/devices,200,OK,Thread Group 1-3,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,196,0,1
+1777450215504,196,GET /api/devices-0,301,Moved Permanently,Thread Group 1-3,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,196,0,1
+1777450215700,765,GET /api/devices-1,200,OK,Thread Group 1-3,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,765,0,1
+1777450216571,130,POST /api/devices,500,Internal Server Error,Thread Group 1-9,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,70,0,0
+1777450216863,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-7,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450216596,310,POST /api/devices,500,Internal Server Error,Thread Group 1-1,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,104,0,0
+1777450215806,1173,GET /api/devices,200,OK,Thread Group 1-6,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,75,0,0
+1777450215806,75,GET /api/devices-0,301,Moved Permanently,Thread Group 1-6,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,75,0,0
+1777450215881,1098,GET /api/devices-1,200,OK,Thread Group 1-6,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1098,0,1
+1777450216596,424,POST /api/devices,500,Internal Server Error,Thread Group 1-2,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,193,0,0
+1777450215834,1206,GET /api/devices,200,OK,Thread Group 1-10,text,true,,8617,385,10,10,http://192.168.2.159:8000/api/devices/,84,0,2
+1777450215834,84,GET /api/devices-0,301,Moved Permanently,Thread Group 1-10,text,true,,299,192,10,10,http://192.168.2.159:8000/api/devices,84,0,2
+1777450215918,1122,GET /api/devices-1,200,OK,Thread Group 1-10,text,true,,8318,193,10,10,http://192.168.2.159:8000/api/devices/,1122,0,1
+1777450217239,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-5,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217347,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-4,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217363,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-8,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217473,44,POST /api/devices,500,Internal Server Error,Thread Group 1-3,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,43,0,0
+1777450217707,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-9,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217907,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-1,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450218030,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-2,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217985,53,POST /api/devices,500,Internal Server Error,Thread Group 1-6,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,48,0,0
+1777450218046,55,POST /api/devices,500,Internal Server Error,Thread Group 1-10,text,false,,21217,254,10,10,http://192.168.2.159:8000/api/devices,51,0,0
+1777450218524,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-3,text,false,,1129,0,10,10,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450217902,725,GET /api/devices,200,OK,Thread Group 1-7,text,true,,8617,385,9,9,http://192.168.2.159:8000/api/devices/,45,0,1
+1777450217902,45,GET /api/devices-0,301,Moved Permanently,Thread Group 1-7,text,true,,299,192,9,9,http://192.168.2.159:8000/api/devices,45,0,1
+1777450217947,680,GET /api/devices-1,200,OK,Thread Group 1-7,text,true,,8318,193,9,9,http://192.168.2.159:8000/api/devices/,680,0,1
+1777450219053,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-6,text,false,,1129,0,8,8,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450219116,0,PUT /api/devices/{id}/status,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in path at index 38: http://192.168.2.159:8000/api/devices/{id}/status,Thread Group 1-10,text,false,,1129,0,7,7,http://192.168.2.159:8000/api/devices/{id}/status,0,0,0
+1777450218279,1243,GET /api/devices,200,OK,Thread Group 1-5,text,true,,8617,385,6,6,http://192.168.2.159:8000/api/devices/,145,0,1
+1777450218279,145,GET /api/devices-0,301,Moved Permanently,Thread Group 1-5,text,true,,299,192,6,6,http://192.168.2.159:8000/api/devices,145,0,1
+1777450218425,1097,GET /api/devices-1,200,OK,Thread Group 1-5,text,true,,8318,193,6,6,http://192.168.2.159:8000/api/devices/,1097,0,1
+1777450218402,1287,GET /api/devices,200,OK,Thread Group 1-8,text,true,,8617,385,5,5,http://192.168.2.159:8000/api/devices/,95,0,1
+1777450218402,95,GET /api/devices-0,301,Moved Permanently,Thread Group 1-8,text,true,,299,192,5,5,http://192.168.2.159:8000/api/devices,95,0,1
+1777450218497,1192,GET /api/devices-1,200,OK,Thread Group 1-8,text,true,,8318,193,5,5,http://192.168.2.159:8000/api/devices/,1192,0,1
+1777450218400,1322,GET /api/devices,200,OK,Thread Group 1-4,text,true,,8617,385,4,4,http://192.168.2.159:8000/api/devices/,148,0,3
+1777450218400,148,GET /api/devices-0,301,Moved Permanently,Thread Group 1-4,text,true,,299,192,4,4,http://192.168.2.159:8000/api/devices,148,0,3
+1777450218548,1174,GET /api/devices-1,200,OK,Thread Group 1-4,text,true,,8318,193,4,4,http://192.168.2.159:8000/api/devices/,1174,0,1
+1777450218716,1286,GET /api/devices,200,OK,Thread Group 1-9,text,true,,8617,385,3,3,http://192.168.2.159:8000/api/devices/,36,0,2
+1777450218716,36,GET /api/devices-0,301,Moved Permanently,Thread Group 1-9,text,true,,299,192,3,3,http://192.168.2.159:8000/api/devices,36,0,2
+1777450218752,1250,GET /api/devices-1,200,OK,Thread Group 1-9,text,true,,8318,193,3,3,http://192.168.2.159:8000/api/devices/,1249,0,1
+1777450218968,1279,GET /api/devices,200,OK,Thread Group 1-1,text,true,,8617,385,2,2,http://192.168.2.159:8000/api/devices/,67,0,1
+1777450218968,67,GET /api/devices-0,301,Moved Permanently,Thread Group 1-1,text,true,,299,192,2,2,http://192.168.2.159:8000/api/devices,67,0,1
+1777450219035,1212,GET /api/devices-1,200,OK,Thread Group 1-1,text,true,,8318,193,2,2,http://192.168.2.159:8000/api/devices/,1212,0,1
+1777450219051,1291,GET /api/devices,200,OK,Thread Group 1-2,text,true,,8617,385,1,1,http://192.168.2.159:8000/api/devices/,217,0,3
+1777450219051,217,GET /api/devices-0,301,Moved Permanently,Thread Group 1-2,text,true,,299,192,1,1,http://192.168.2.159:8000/api/devices,217,0,3
+1777450219268,1074,GET /api/devices-1,200,OK,Thread Group 1-2,text,true,,8318,193,1,1,http://192.168.2.159:8000/api/devices/,1074,0,1

@@ -1,0 +1,61 @@
+# AI 全链路软件测试自动化系统 - 物联监测系统配置
+# ================================================
+
+# 项目基本信息
+project_name: "物联监测系统"
+project_type: "internal"
+version: "1.0.0"
+
+# 目标系统
+target:
+  base_url: "http://192.168.2.159:8000"
+  frontend_url: "http://192.168.2.159:5173"
+  api_doc_url: "D:\\TestHub\\StableWatch\\StableWatch_API接口文档.md"
+  api_doc_type: "markdown"  # 本地 Markdown 格式接口文档
+
+# 技术栈
+tech_stack:
+  frontend: "vue3"
+  build_tool: "vite"
+  backend: "django"
+  api_framework: "drf"       # Django REST Framework
+  database: "mysql"
+  api_style: "rest"
+
+# 测试工具
+tools:
+  ui_tool: "playwright"
+  api_tool: "httpx"
+  perf_tool: "jmeter"
+  security_tool: "zap"
+  jmeter_path: "D:\\jmeter\\jmeter\\bin"
+
+# 认证配置（Session/Cookie 模式，登录成功返回 loggedIn:true）
+auth:
+  method: "session"              # Session/Cookie 认证，非 JWT
+  login_url: "/api/auth/login/"  # 登录端点（也支持 /api/accounts/login/）
+  username: "admin"
+  password: "123456"
+  token_path: ""                 # 无 JWT Token，Session 模式
+  auth_header: "Cookie"          # 后续请求通过 Cookie 鉴权
+  login_success_key: "loggedIn"  # 登录成功判断字段
+  login_success_value: "true"    # 登录成功判断值
+  roles:
+    - role: "admin"
+      username: "admin"
+      password: "123456"
+
+# v2.0 Agent 配置
+agent:
+  llm:
+    provider: "glm"
+    model: "glm-4.5-air"
+    api_key: "${GLM_API_KEY}"  # 从环境变量读取，避免明文暴露
+  max_steps: 50
+  max_tokens_budget: 800000
+  retry_on_error: 3
+  enable_planner: true
+  enable_memory: true
+  plan_first: true
+  verbose: true
+  output_dir: "./output"

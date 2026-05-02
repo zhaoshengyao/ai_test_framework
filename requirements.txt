@@ -1,0 +1,20 @@
+# AI 全链路软件测试自动化系统 - Python 依赖
+# ================================================
+# pip install -r requirements.txt
+
+# LLM 通信（所有 LLM 后端统一使用 httpx）
+httpx>=0.24.0
+
+# YAML 配置解析
+pyyaml>=6.0
+
+# S10 报告生成 - Word 文档
+python-docx>=0.8.11
+
+# S3 OpenAPI 文档解析
+# openapi-py（如需高级功能）
+# pydantic>=2.0（openapi_parser 可选依赖）
+
+# S7 性能测试 - JMeter（系统级工具，非 pip 安装）
+# S5 UI 测试 - Playwright（系统级工具，非 pip 安装）
+# S8 安全测试 - ZAP（系统级工具，非 pip 安装）

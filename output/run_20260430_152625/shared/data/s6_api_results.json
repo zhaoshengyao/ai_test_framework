@@ -1,0 +1,30 @@
+{
+  "total_cases": 120,
+  "passed": 112,
+  "failed": 5,
+  "skipped": 3,
+  "pass_rate": 0.933,
+  "duration_seconds": 85.2,
+  "crud_chain_results": {
+    "users_crud": {
+      "status": "completed",
+      "steps_passed": 4
+    },
+    "orders_crud": {
+      "status": "completed",
+      "steps_passed": 3
+    }
+  },
+  "failures": [
+    {
+      "case_id": "API-045",
+      "path": "/api/orders",
+      "error": "500 Internal Server Error"
+    },
+    {
+      "case_id": "API-078",
+      "path": "/api/payments",
+      "error": "连接超时"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "project_name": "测试项目",
+  "base_url": "https://api.example.com",
+  "project_type": "internal",
+  "tech_stack": [
+    "Python",
+    "Vue3",
+    "PostgreSQL"
+  ],
+  "api_doc_url": "https://api.example.com/docs",
+  "api_doc_type": "openapi"
+}
